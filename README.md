@@ -17,7 +17,7 @@ Napovídá české a slovenské adresy a hlídá překlepy ve formulářích. B�
 
 **Co jsem s tím udělal.** Napsal jsem si to sám.
 
-**Co z toho máte vy.** Stáhnete si to zadarmo. Vložíte jeden řádek do stránky, nezakládáte účet a za dotazy neplatíte. Potřebujete k tomu jen vlastní server.
+**Co z toho máte vy.** Stáhnete si to zadarmo. Vložíte jeden řádek do stránky, nezakládáte účet a za dotazy neplatíte. Vyzkoušíte si to [hned a bez instalace](#vyzkoušejte-hned-bez-instalace), na ostrý provoz potřebujete vlastní server.
 
 Jestli nechcete provozovat vlastní server nebo potřebujete adresy i z jiných zemí než z Česka a Slovenska, hotová služba vám poslouží líp.
 
@@ -37,6 +37,30 @@ Jestli nechcete provozovat vlastní server nebo potřebujete adresy i z jiných 
 - **Datové schránky OVM:** kontrola ID a našeptávání téměř 18 tisíc schránek českých úřadů, soudů, obcí a škol z otevřeného seznamu ISDS a přes 11 tisíc elektronických schránek slovenských úřadů a škol (bez fyzických osob).
 - **Obory CZ-NACE 2025 a SK NACE:** kontrola a našeptávání přes 1 760 českých a přes 1 040 slovenských oborů ekonomické činnosti.
 - **Slovenské hlášky** ve formuláři i v API.
+
+## Vyzkoušejte hned, bez instalace
+
+Vložte do stránky s formulářem jeden řádek a políčko s adresou začne napovídat. Běží to u nás, nic nestahujete ani nezakládáte:
+
+```html
+<script src="https://naseptavac.mikeo.cz/naseptavac.js" defer></script>
+```
+
+Políčko pozná podle jména `adresa`, `ulice` nebo `address`, jinak mu dejte `data-naseptavac="adresa"`. Obec a PSČ se doplní do políček `data-naseptavac="mesto"` a `data-naseptavac="psc"`. Bez webu si to zkusíte v terminálu:
+
+```sh
+curl "https://naseptavac.mikeo.cz/api/adresy?q=vaclavske+nam"
+```
+
+Co od toho čekat:
+
+- Je to na zkoušku a pro malé weby. Umí jen české adresy. Slovenské adresy, e-maily, telefony, účty, firmy a zbytek máte na vlastním serveru.
+- Limity: 30 dotazů za minutu a 300 denně na jednu IP adresu (lidé v jedné firmě ji mívají společnou), 1 000 denně na jeden web a na jednu síť IPv6 (/48), 20 000 denně pro všechny dohromady. Na vyplnění jedné adresy padne obvykle kolem šesti dotazů. Když limit dojde, políčko zůstane obyčejným políčkem a formulář jde dál odeslat.
+- Bez záruky. Služba může vypadnout, změnit se nebo ji můžeme vypnout.
+- Co člověk do políčka s adresou píše, posílá se na náš server a cestou jde přes Cloudflare. Dotazy neukládáme ani nelogujeme, IP adresu a jméno webu držíme jen v paměti, abychom spočítali limit. Napište to návštěvníkům do zásad ochrany soukromí.
+- U adres uveďte zdroj ČÚZK.
+
+Na ostrý provoz si spusťte vlastní server, je to [jeden příkaz](#spuštění).
 
 ## Srovnání s Foxentry
 

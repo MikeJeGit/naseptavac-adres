@@ -17,7 +17,7 @@ Suggests Czech and Slovak addresses and catches typos in forms. Runs on your own
 
 **What I did about it.** I wrote my own.
 
-**What you get.** You download it for free. One line in your page, no account, no price per request. All you need is your own server.
+**What you get.** You download it for free. One line in your page, no account, no price per request. You can try it [right now without installing anything](#try-it-now-nothing-to-install); for real use you need your own server.
 
 If you don't want to run a server or need addresses outside Czechia and Slovakia, a ready-made service will suit you better.
 
@@ -40,6 +40,30 @@ The form in the pictures is my own example in English. The suggestions are real 
 - **Economic activities:** code validation and autocomplete for 1,760+ Czech (CZ-NACE 2025) and 1,040+ Slovak (SK NACE) classifications.
 
 Messages shown to users are in Czech or Slovak.
+
+## Try it now, nothing to install
+
+Add one line to a page with a form and the address field starts suggesting. It runs on our server, so there is nothing to download and no account:
+
+```html
+<script src="https://naseptavac.mikeo.cz/naseptavac.js" defer></script>
+```
+
+It finds the field by its name, `address`, `adresa` or `ulice`; otherwise add `data-naseptavac="adresa"` to it. The town and postcode go to fields marked `data-naseptavac="mesto"` and `data-naseptavac="psc"`. No website at hand? Try it in a terminal:
+
+```sh
+curl "https://naseptavac.mikeo.cz/api/adresy?q=vaclavske+nam"
+```
+
+What to expect:
+
+- It is for trying things out and for small websites. It knows Czech addresses only. Slovak addresses, e-mails, phone numbers, bank accounts, companies and the rest come with your own server.
+- Limits: 30 requests a minute and 300 a day per IP address (people in one office often share one), 1,000 a day per website and per IPv6 network (/48), 20,000 a day for everybody together. Filling in one address usually takes about six requests. When a limit runs out, the field becomes an ordinary field again and the form can still be sent.
+- No guarantees. The service can go down, change, or we may switch it off.
+- What people type into the address field is sent to our server and passes through Cloudflare on the way. We don't store or log the queries; the IP address and the name of the website stay in memory only, to count the limits. Tell your visitors in your privacy policy.
+- Credit ČÚZK as the source of the addresses.
+
+For real use run your own server, it takes [one command](#run-it).
 
 ## Compared with Foxentry
 
