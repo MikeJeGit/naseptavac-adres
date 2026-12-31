@@ -1,0 +1,2383 @@
+[
+  {
+    "kod": "AD",
+    "kod3": "AND",
+    "cislo": "020",
+    "nazev": "Andorra",
+    "plny_nazev": "Andorrské knížectví",
+    "predvolba": "+376",
+    "eu": false
+  },
+  {
+    "kod": "AE",
+    "kod3": "ARE",
+    "cislo": "784",
+    "nazev": "Spojené arabské emiráty",
+    "plny_nazev": "Stát Spojené arabské emiráty",
+    "predvolba": "+971",
+    "eu": false
+  },
+  {
+    "kod": "AF",
+    "kod3": "AFG",
+    "cislo": "004",
+    "nazev": "Afghánistán",
+    "plny_nazev": "Afghánská islámská republika",
+    "predvolba": "+93",
+    "eu": false,
+    "nazev_sk": "Afganistan"
+  },
+  {
+    "kod": "AG",
+    "kod3": "ATG",
+    "cislo": "028",
+    "nazev": "Antigua a Barbuda",
+    "plny_nazev": "Antigua a Barbuda",
+    "predvolba": "+1",
+    "eu": false
+  },
+  {
+    "kod": "AI",
+    "kod3": "AIA",
+    "cislo": "660",
+    "nazev": "Anguilla",
+    "plny_nazev": "Anguilla",
+    "predvolba": "+1",
+    "eu": false
+  },
+  {
+    "kod": "AL",
+    "kod3": "ALB",
+    "cislo": "008",
+    "nazev": "Albánie",
+    "plny_nazev": "Albánská republika",
+    "predvolba": "+355",
+    "eu": false,
+    "nazev_sk": "Albánsko"
+  },
+  {
+    "kod": "AM",
+    "kod3": "ARM",
+    "cislo": "051",
+    "nazev": "Arménie",
+    "plny_nazev": "Arménská republika",
+    "predvolba": "+374",
+    "eu": false,
+    "nazev_sk": "Arménsko"
+  },
+  {
+    "kod": "AO",
+    "kod3": "AGO",
+    "cislo": "024",
+    "nazev": "Angola",
+    "plny_nazev": "Angolská republika",
+    "predvolba": "+244",
+    "eu": false
+  },
+  {
+    "kod": "AQ",
+    "kod3": "ATA",
+    "cislo": "010",
+    "nazev": "Antarktida",
+    "plny_nazev": "Antarktida",
+    "predvolba": "",
+    "eu": false,
+    "nazev_sk": "Antarktída"
+  },
+  {
+    "kod": "AR",
+    "kod3": "ARG",
+    "cislo": "032",
+    "nazev": "Argentina",
+    "plny_nazev": "Argentinská republika",
+    "predvolba": "+54",
+    "eu": false,
+    "nazev_sk": "Argentína"
+  },
+  {
+    "kod": "AS",
+    "kod3": "ASM",
+    "cislo": "016",
+    "nazev": "Americká Samoa",
+    "plny_nazev": "Území Americká Samoa",
+    "predvolba": "+1",
+    "eu": false
+  },
+  {
+    "kod": "AT",
+    "kod3": "AUT",
+    "cislo": "040",
+    "nazev": "Rakousko",
+    "plny_nazev": "Rakouská republika",
+    "predvolba": "+43",
+    "eu": true,
+    "nazev_sk": "Rakúsko"
+  },
+  {
+    "kod": "AU",
+    "kod3": "AUS",
+    "cislo": "036",
+    "nazev": "Austrálie",
+    "plny_nazev": "Australské společenství",
+    "predvolba": "+61",
+    "eu": false,
+    "nazev_sk": "Austrália"
+  },
+  {
+    "kod": "AW",
+    "kod3": "ABW",
+    "cislo": "533",
+    "nazev": "Aruba",
+    "plny_nazev": "Aruba",
+    "predvolba": "+297",
+    "eu": false
+  },
+  {
+    "kod": "AX",
+    "kod3": "ALA",
+    "cislo": "248",
+    "nazev": "Alandy",
+    "plny_nazev": "Provincie Alandy",
+    "predvolba": "+358",
+    "eu": false,
+    "alias": "Ålandy"
+  },
+  {
+    "kod": "AZ",
+    "kod3": "AZE",
+    "cislo": "031",
+    "nazev": "Ázerbájdžán",
+    "plny_nazev": "Ázerbájdžánská republika",
+    "predvolba": "+994",
+    "eu": false,
+    "nazev_sk": "Azerbajdžan"
+  },
+  {
+    "kod": "BA",
+    "kod3": "BIH",
+    "cislo": "070",
+    "nazev": "Bosna a Hercegovina",
+    "plny_nazev": "Bosna a Hercegovina",
+    "predvolba": "+387",
+    "eu": false
+  },
+  {
+    "kod": "BB",
+    "kod3": "BRB",
+    "cislo": "052",
+    "nazev": "Barbados",
+    "plny_nazev": "Barbados",
+    "predvolba": "+1",
+    "eu": false
+  },
+  {
+    "kod": "BD",
+    "kod3": "BGD",
+    "cislo": "050",
+    "nazev": "Bangladéš",
+    "plny_nazev": "Bangladéšská lidová republika",
+    "predvolba": "+880",
+    "eu": false
+  },
+  {
+    "kod": "BE",
+    "kod3": "BEL",
+    "cislo": "056",
+    "nazev": "Belgie",
+    "plny_nazev": "Belgické království",
+    "predvolba": "+32",
+    "eu": true,
+    "nazev_sk": "Belgicko"
+  },
+  {
+    "kod": "BF",
+    "kod3": "BFA",
+    "cislo": "854",
+    "nazev": "Burkina Faso",
+    "plny_nazev": "Burkina Faso",
+    "predvolba": "+226",
+    "eu": false
+  },
+  {
+    "kod": "BG",
+    "kod3": "BGR",
+    "cislo": "100",
+    "nazev": "Bulharsko",
+    "plny_nazev": "Bulharská republika",
+    "predvolba": "+359",
+    "eu": true
+  },
+  {
+    "kod": "BH",
+    "kod3": "BHR",
+    "cislo": "048",
+    "nazev": "Bahrajn",
+    "plny_nazev": "Království Bahrajn",
+    "predvolba": "+973",
+    "eu": false
+  },
+  {
+    "kod": "BI",
+    "kod3": "BDI",
+    "cislo": "108",
+    "nazev": "Burundi",
+    "plny_nazev": "Burundská republika",
+    "predvolba": "+257",
+    "eu": false
+  },
+  {
+    "kod": "BJ",
+    "kod3": "BEN",
+    "cislo": "204",
+    "nazev": "Benin",
+    "plny_nazev": "Beninská republika",
+    "predvolba": "+229",
+    "eu": false
+  },
+  {
+    "kod": "BL",
+    "kod3": "BLM",
+    "cislo": "652",
+    "nazev": "Svatý Bartoloměj",
+    "plny_nazev": "Společenství Svatý Bartoloměj",
+    "predvolba": "+590",
+    "eu": false,
+    "nazev_sk": "Svätý Bartolomej"
+  },
+  {
+    "kod": "BM",
+    "kod3": "BMU",
+    "cislo": "060",
+    "nazev": "Bermudy",
+    "plny_nazev": "Bermudy",
+    "predvolba": "+1",
+    "eu": false
+  },
+  {
+    "kod": "BN",
+    "kod3": "BRN",
+    "cislo": "096",
+    "nazev": "Brunej",
+    "plny_nazev": "Stát Brunej Darussalam",
+    "predvolba": "+673",
+    "eu": false
+  },
+  {
+    "kod": "BO",
+    "kod3": "BOL",
+    "cislo": "068",
+    "nazev": "Bolívie",
+    "plny_nazev": "Mnohonárodní stát Bolívie",
+    "predvolba": "+591",
+    "eu": false,
+    "nazev_sk": "Bolívia"
+  },
+  {
+    "kod": "BQ",
+    "kod3": "BES",
+    "cislo": "535",
+    "nazev": "Bonaire, Svatý Eustach a Saba",
+    "plny_nazev": "Bonaire, Svatý Eustach a Saba",
+    "predvolba": "+599",
+    "eu": false,
+    "alias": "Karibské Nizozemsko",
+    "nazev_sk": "Karibské Holandsko"
+  },
+  {
+    "kod": "BR",
+    "kod3": "BRA",
+    "cislo": "076",
+    "nazev": "Brazílie",
+    "plny_nazev": "Brazilská federativní republika",
+    "predvolba": "+55",
+    "eu": false,
+    "nazev_sk": "Brazília"
+  },
+  {
+    "kod": "BS",
+    "kod3": "BHS",
+    "cislo": "044",
+    "nazev": "Bahamy",
+    "plny_nazev": "Bahamské společenství",
+    "predvolba": "+1",
+    "eu": false
+  },
+  {
+    "kod": "BT",
+    "kod3": "BTN",
+    "cislo": "064",
+    "nazev": "Bhútán",
+    "plny_nazev": "Bhútánské království",
+    "predvolba": "+975",
+    "eu": false,
+    "nazev_sk": "Bhután"
+  },
+  {
+    "kod": "BV",
+    "kod3": "BVT",
+    "cislo": "074",
+    "nazev": "Bouvetův ostrov",
+    "plny_nazev": "Bouvetův ostrov",
+    "predvolba": "",
+    "eu": false,
+    "nazev_sk": "Bouvetov ostrov"
+  },
+  {
+    "kod": "BW",
+    "kod3": "BWA",
+    "cislo": "072",
+    "nazev": "Botswana",
+    "plny_nazev": "Botswanská republika",
+    "predvolba": "+267",
+    "eu": false
+  },
+  {
+    "kod": "BY",
+    "kod3": "BLR",
+    "cislo": "112",
+    "nazev": "Bělorusko",
+    "plny_nazev": "Běloruská republika",
+    "predvolba": "+375",
+    "eu": false,
+    "nazev_sk": "Bielorusko"
+  },
+  {
+    "kod": "BZ",
+    "kod3": "BLZ",
+    "cislo": "084",
+    "nazev": "Belize",
+    "plny_nazev": "Belize",
+    "predvolba": "+501",
+    "eu": false
+  },
+  {
+    "kod": "CA",
+    "kod3": "CAN",
+    "cislo": "124",
+    "nazev": "Kanada",
+    "plny_nazev": "Kanada",
+    "predvolba": "+1",
+    "eu": false
+  },
+  {
+    "kod": "CC",
+    "kod3": "CCK",
+    "cislo": "166",
+    "nazev": "Kokosové (Keelingovy) ostrovy",
+    "plny_nazev": "Území Kokosové (Keelingovy) ostrovy",
+    "predvolba": "+61",
+    "eu": false,
+    "alias": "Kokosové ostrovy",
+    "nazev_sk": "Kokosové ostrovy"
+  },
+  {
+    "kod": "CD",
+    "kod3": "COD",
+    "cislo": "180",
+    "nazev": "Konžská demokratická republika",
+    "plny_nazev": "Konžská demokratická republika",
+    "predvolba": "+243",
+    "eu": false,
+    "alias": "Kongo – Kinshasa"
+  },
+  {
+    "kod": "CF",
+    "kod3": "CAF",
+    "cislo": "140",
+    "nazev": "Středoafrická republika",
+    "plny_nazev": "Středoafrická republika",
+    "predvolba": "+236",
+    "eu": false,
+    "nazev_sk": "Stredoafrická republika"
+  },
+  {
+    "kod": "CG",
+    "kod3": "COG",
+    "cislo": "178",
+    "nazev": "Konžská republika",
+    "plny_nazev": "Konžská republika",
+    "predvolba": "+242",
+    "eu": false,
+    "alias": "Kongo – Brazzaville"
+  },
+  {
+    "kod": "CH",
+    "kod3": "CHE",
+    "cislo": "756",
+    "nazev": "Švýcarsko",
+    "plny_nazev": "Švýcarská konfederace",
+    "predvolba": "+41",
+    "eu": false,
+    "nazev_sk": "Švajčiarsko"
+  },
+  {
+    "kod": "CI",
+    "kod3": "CIV",
+    "cislo": "384",
+    "nazev": "Pobřeží slonoviny",
+    "plny_nazev": "Republika Pobřeží slonoviny",
+    "predvolba": "+225",
+    "eu": false,
+    "nazev_sk": "Pobrežie Slonoviny"
+  },
+  {
+    "kod": "CK",
+    "kod3": "COK",
+    "cislo": "184",
+    "nazev": "Cookovy ostrovy",
+    "plny_nazev": "Cookovy ostrovy",
+    "predvolba": "+682",
+    "eu": false,
+    "nazev_sk": "Cookove ostrovy"
+  },
+  {
+    "kod": "CL",
+    "kod3": "CHL",
+    "cislo": "152",
+    "nazev": "Chile",
+    "plny_nazev": "Chilská republika",
+    "predvolba": "+56",
+    "eu": false,
+    "nazev_sk": "Čile"
+  },
+  {
+    "kod": "CM",
+    "kod3": "CMR",
+    "cislo": "120",
+    "nazev": "Kamerun",
+    "plny_nazev": "Kamerunská republika",
+    "predvolba": "+237",
+    "eu": false
+  },
+  {
+    "kod": "CN",
+    "kod3": "CHN",
+    "cislo": "156",
+    "nazev": "Čína",
+    "plny_nazev": "Čínská lidová republika",
+    "predvolba": "+86",
+    "eu": false
+  },
+  {
+    "kod": "CO",
+    "kod3": "COL",
+    "cislo": "170",
+    "nazev": "Kolumbie",
+    "plny_nazev": "Kolumbijská republika",
+    "predvolba": "+57",
+    "eu": false,
+    "nazev_sk": "Kolumbia"
+  },
+  {
+    "kod": "CR",
+    "kod3": "CRI",
+    "cislo": "188",
+    "nazev": "Kostarika",
+    "plny_nazev": "Kostarická republika",
+    "predvolba": "+506",
+    "eu": false
+  },
+  {
+    "kod": "CU",
+    "kod3": "CUB",
+    "cislo": "192",
+    "nazev": "Kuba",
+    "plny_nazev": "Kubánská republika",
+    "predvolba": "+53",
+    "eu": false
+  },
+  {
+    "kod": "CV",
+    "kod3": "CPV",
+    "cislo": "132",
+    "nazev": "Kapverdy",
+    "plny_nazev": "Kapverdská republika",
+    "predvolba": "+238",
+    "eu": false
+  },
+  {
+    "kod": "CW",
+    "kod3": "CUW",
+    "cislo": "531",
+    "nazev": "Curaçao",
+    "plny_nazev": "Země Curaçao",
+    "predvolba": "+599",
+    "eu": false
+  },
+  {
+    "kod": "CX",
+    "kod3": "CXR",
+    "cislo": "162",
+    "nazev": "Vánoční ostrov",
+    "plny_nazev": "Území Vánoční ostrov",
+    "predvolba": "+61",
+    "eu": false,
+    "nazev_sk": "Vianočný ostrov"
+  },
+  {
+    "kod": "CY",
+    "kod3": "CYP",
+    "cislo": "196",
+    "nazev": "Kypr",
+    "plny_nazev": "Kyperská republika",
+    "predvolba": "+357",
+    "eu": true,
+    "nazev_sk": "Cyprus"
+  },
+  {
+    "kod": "CZ",
+    "kod3": "CZE",
+    "cislo": "203",
+    "nazev": "Česko",
+    "plny_nazev": "Česká republika",
+    "predvolba": "+420",
+    "eu": true
+  },
+  {
+    "kod": "DE",
+    "kod3": "DEU",
+    "cislo": "276",
+    "nazev": "Německo",
+    "plny_nazev": "Spolková republika Německo",
+    "predvolba": "+49",
+    "eu": true,
+    "nazev_sk": "Nemecko"
+  },
+  {
+    "kod": "DJ",
+    "kod3": "DJI",
+    "cislo": "262",
+    "nazev": "Džibutsko",
+    "plny_nazev": "Džibutská republika",
+    "predvolba": "+253",
+    "eu": false
+  },
+  {
+    "kod": "DK",
+    "kod3": "DNK",
+    "cislo": "208",
+    "nazev": "Dánsko",
+    "plny_nazev": "Dánské království",
+    "predvolba": "+45",
+    "eu": true
+  },
+  {
+    "kod": "DM",
+    "kod3": "DMA",
+    "cislo": "212",
+    "nazev": "Dominika",
+    "plny_nazev": "Dominické společenství",
+    "predvolba": "+1",
+    "eu": false
+  },
+  {
+    "kod": "DO",
+    "kod3": "DOM",
+    "cislo": "214",
+    "nazev": "Dominikánská republika",
+    "plny_nazev": "Dominikánská republika",
+    "predvolba": "+1",
+    "eu": false,
+    "nazev_sk": "Dominikánska republika"
+  },
+  {
+    "kod": "DZ",
+    "kod3": "DZA",
+    "cislo": "012",
+    "nazev": "Alžírsko",
+    "plny_nazev": "Alžírská demokratická a lidová republika",
+    "predvolba": "+213",
+    "eu": false
+  },
+  {
+    "kod": "EC",
+    "kod3": "ECU",
+    "cislo": "218",
+    "nazev": "Ekvádor",
+    "plny_nazev": "Ekvádorská republika",
+    "predvolba": "+593",
+    "eu": false
+  },
+  {
+    "kod": "EE",
+    "kod3": "EST",
+    "cislo": "233",
+    "nazev": "Estonsko",
+    "plny_nazev": "Estonská republika",
+    "predvolba": "+372",
+    "eu": true,
+    "nazev_sk": "Estónsko"
+  },
+  {
+    "kod": "EG",
+    "kod3": "EGY",
+    "cislo": "818",
+    "nazev": "Egypt",
+    "plny_nazev": "Egyptská arabská republika",
+    "predvolba": "+20",
+    "eu": false
+  },
+  {
+    "kod": "EH",
+    "kod3": "ESH",
+    "cislo": "732",
+    "nazev": "Západní Sahara",
+    "plny_nazev": "Saharská arabská demokratická republika",
+    "predvolba": "+212",
+    "eu": false,
+    "nazev_sk": "Západná Sahara"
+  },
+  {
+    "kod": "ER",
+    "kod3": "ERI",
+    "cislo": "232",
+    "nazev": "Eritrea",
+    "plny_nazev": "Stát Eritrea",
+    "predvolba": "+291",
+    "eu": false
+  },
+  {
+    "kod": "ES",
+    "kod3": "ESP",
+    "cislo": "724",
+    "nazev": "Španělsko",
+    "plny_nazev": "Španělské království",
+    "predvolba": "+34",
+    "eu": true,
+    "nazev_sk": "Španielsko"
+  },
+  {
+    "kod": "ET",
+    "kod3": "ETH",
+    "cislo": "231",
+    "nazev": "Etiopie",
+    "plny_nazev": "Etiopská federativní demokratická republika",
+    "predvolba": "+251",
+    "eu": false,
+    "nazev_sk": "Etiópia"
+  },
+  {
+    "kod": "FI",
+    "kod3": "FIN",
+    "cislo": "246",
+    "nazev": "Finsko",
+    "plny_nazev": "Finská republika",
+    "predvolba": "+358",
+    "eu": true,
+    "nazev_sk": "Fínsko"
+  },
+  {
+    "kod": "FJ",
+    "kod3": "FJI",
+    "cislo": "242",
+    "nazev": "Fidži",
+    "plny_nazev": "Fidžijská republika",
+    "predvolba": "+679",
+    "eu": false
+  },
+  {
+    "kod": "FK",
+    "kod3": "FLK",
+    "cislo": "238",
+    "nazev": "Falklandy (Malvíny)",
+    "plny_nazev": "Falklandy (Malvíny)",
+    "predvolba": "+500",
+    "eu": false,
+    "alias": "Falklandské ostrovy",
+    "nazev_sk": "Falklandy"
+  },
+  {
+    "kod": "FM",
+    "kod3": "FSM",
+    "cislo": "583",
+    "nazev": "Mikronésie",
+    "plny_nazev": "Federativní státy Mikronésie",
+    "predvolba": "+691",
+    "eu": false,
+    "nazev_sk": "Mikronézia"
+  },
+  {
+    "kod": "FO",
+    "kod3": "FRO",
+    "cislo": "234",
+    "nazev": "Faerské ostrovy",
+    "plny_nazev": "Faerské ostrovy",
+    "predvolba": "+298",
+    "eu": false
+  },
+  {
+    "kod": "FR",
+    "kod3": "FRA",
+    "cislo": "250",
+    "nazev": "Francie",
+    "plny_nazev": "Francouzská republika",
+    "predvolba": "+33",
+    "eu": true,
+    "nazev_sk": "Francúzsko"
+  },
+  {
+    "kod": "GA",
+    "kod3": "GAB",
+    "cislo": "266",
+    "nazev": "Gabon",
+    "plny_nazev": "Gabonská republika",
+    "predvolba": "+241",
+    "eu": false
+  },
+  {
+    "kod": "GB",
+    "kod3": "GBR",
+    "cislo": "826",
+    "nazev": "Velká Británie a Severní Irsko",
+    "plny_nazev": "Spojené království Velké Británie a Severního Irska",
+    "predvolba": "+44",
+    "eu": false,
+    "alias": "Spojené království",
+    "nazev_sk": "Spojené kráľovstvo"
+  },
+  {
+    "kod": "GD",
+    "kod3": "GRD",
+    "cislo": "308",
+    "nazev": "Grenada",
+    "plny_nazev": "Grenada",
+    "predvolba": "+1",
+    "eu": false
+  },
+  {
+    "kod": "GE",
+    "kod3": "GEO",
+    "cislo": "268",
+    "nazev": "Gruzie",
+    "plny_nazev": "Gruzie",
+    "predvolba": "+995",
+    "eu": false,
+    "nazev_sk": "Gruzínsko"
+  },
+  {
+    "kod": "GF",
+    "kod3": "GUF",
+    "cislo": "254",
+    "nazev": "Francouzská Guyana",
+    "plny_nazev": "Francouzská Guyana",
+    "predvolba": "+594",
+    "eu": false,
+    "nazev_sk": "Francúzska Guyana"
+  },
+  {
+    "kod": "GG",
+    "kod3": "GGY",
+    "cislo": "831",
+    "nazev": "Guernsey",
+    "plny_nazev": "Bailiwick Guernsey",
+    "predvolba": "+44",
+    "eu": false
+  },
+  {
+    "kod": "GH",
+    "kod3": "GHA",
+    "cislo": "288",
+    "nazev": "Ghana",
+    "plny_nazev": "Ghanská republika",
+    "predvolba": "+233",
+    "eu": false
+  },
+  {
+    "kod": "GI",
+    "kod3": "GIB",
+    "cislo": "292",
+    "nazev": "Gibraltar",
+    "plny_nazev": "Gibraltar",
+    "predvolba": "+350",
+    "eu": false,
+    "nazev_sk": "Gibraltár"
+  },
+  {
+    "kod": "GL",
+    "kod3": "GRL",
+    "cislo": "304",
+    "nazev": "Grónsko",
+    "plny_nazev": "Grónsko",
+    "predvolba": "+299",
+    "eu": false
+  },
+  {
+    "kod": "GM",
+    "kod3": "GMB",
+    "cislo": "270",
+    "nazev": "Gambie",
+    "plny_nazev": "Gambijská republika",
+    "predvolba": "+220",
+    "eu": false,
+    "nazev_sk": "Gambia"
+  },
+  {
+    "kod": "GN",
+    "kod3": "GIN",
+    "cislo": "324",
+    "nazev": "Guinea",
+    "plny_nazev": "Guinejská republika",
+    "predvolba": "+224",
+    "eu": false
+  },
+  {
+    "kod": "GP",
+    "kod3": "GLP",
+    "cislo": "312",
+    "nazev": "Guadeloupe",
+    "plny_nazev": "Region Guadeloupe",
+    "predvolba": "+590",
+    "eu": false
+  },
+  {
+    "kod": "GQ",
+    "kod3": "GNQ",
+    "cislo": "226",
+    "nazev": "Rovníková Guinea",
+    "plny_nazev": "Republika Rovníková Guinea",
+    "predvolba": "+240",
+    "eu": false
+  },
+  {
+    "kod": "GR",
+    "kod3": "GRC",
+    "cislo": "300",
+    "nazev": "Řecko",
+    "plny_nazev": "Řecká republika",
+    "predvolba": "+30",
+    "eu": true,
+    "nazev_sk": "Grécko"
+  },
+  {
+    "kod": "GS",
+    "kod3": "SGS",
+    "cislo": "239",
+    "nazev": "Jižní Georgie a Jižní Sandwichovy ostrovy",
+    "plny_nazev": "Jižní Georgie a Jižní Sandwichovy ostrovy",
+    "predvolba": "",
+    "eu": false,
+    "nazev_sk": "Južná Georgia a Južné Sandwichove ostrovy"
+  },
+  {
+    "kod": "GT",
+    "kod3": "GTM",
+    "cislo": "320",
+    "nazev": "Guatemala",
+    "plny_nazev": "Guatemalská republika",
+    "predvolba": "+502",
+    "eu": false
+  },
+  {
+    "kod": "GU",
+    "kod3": "GUM",
+    "cislo": "316",
+    "nazev": "Guam",
+    "plny_nazev": "Teritorium Guam",
+    "predvolba": "+1",
+    "eu": false
+  },
+  {
+    "kod": "GW",
+    "kod3": "GNB",
+    "cislo": "624",
+    "nazev": "Guinea-Bissau",
+    "plny_nazev": "Republika Guinea-Bissau",
+    "predvolba": "+245",
+    "eu": false
+  },
+  {
+    "kod": "GY",
+    "kod3": "GUY",
+    "cislo": "328",
+    "nazev": "Guyana",
+    "plny_nazev": "Guyanská kooperativní republika",
+    "predvolba": "+592",
+    "eu": false
+  },
+  {
+    "kod": "HK",
+    "kod3": "HKG",
+    "cislo": "344",
+    "nazev": "Hongkong",
+    "plny_nazev": "Zvláštní administrativní oblast Čínské lidové republiky Hongkong",
+    "predvolba": "+852",
+    "eu": false,
+    "alias": "Hongkong – ZAO Číny",
+    "nazev_sk": "Hongkong – OAO Číny"
+  },
+  {
+    "kod": "HM",
+    "kod3": "HMD",
+    "cislo": "334",
+    "nazev": "Heardův ostrov a MacDonaldovy ostrovy",
+    "plny_nazev": "Heardův ostrov a MacDonaldovy ostrovy",
+    "predvolba": "",
+    "eu": false,
+    "alias": "Heardův ostrov a McDonaldovy ostrovy",
+    "nazev_sk": "Heardov ostrov a Macdonaldove ostrovy"
+  },
+  {
+    "kod": "HN",
+    "kod3": "HND",
+    "cislo": "340",
+    "nazev": "Honduras",
+    "plny_nazev": "Honduraská republika",
+    "predvolba": "+504",
+    "eu": false
+  },
+  {
+    "kod": "HR",
+    "kod3": "HRV",
+    "cislo": "191",
+    "nazev": "Chorvatsko",
+    "plny_nazev": "Chorvatská republika",
+    "predvolba": "+385",
+    "eu": true,
+    "nazev_sk": "Chorvátsko"
+  },
+  {
+    "kod": "HT",
+    "kod3": "HTI",
+    "cislo": "332",
+    "nazev": "Haiti",
+    "plny_nazev": "Republika Haiti",
+    "predvolba": "+509",
+    "eu": false
+  },
+  {
+    "kod": "HU",
+    "kod3": "HUN",
+    "cislo": "348",
+    "nazev": "Maďarsko",
+    "plny_nazev": "Maďarsko",
+    "predvolba": "+36",
+    "eu": true
+  },
+  {
+    "kod": "ID",
+    "kod3": "IDN",
+    "cislo": "360",
+    "nazev": "Indonésie",
+    "plny_nazev": "Indonéská republika",
+    "predvolba": "+62",
+    "eu": false,
+    "nazev_sk": "Indonézia"
+  },
+  {
+    "kod": "IE",
+    "kod3": "IRL",
+    "cislo": "372",
+    "nazev": "Irsko",
+    "plny_nazev": "Irsko",
+    "predvolba": "+353",
+    "eu": true,
+    "nazev_sk": "Írsko"
+  },
+  {
+    "kod": "IL",
+    "kod3": "ISR",
+    "cislo": "376",
+    "nazev": "Izrael",
+    "plny_nazev": "Stát Izrael",
+    "predvolba": "+972",
+    "eu": false
+  },
+  {
+    "kod": "IM",
+    "kod3": "IMN",
+    "cislo": "833",
+    "nazev": "Man",
+    "plny_nazev": "Ostrov Man",
+    "predvolba": "+44",
+    "eu": false,
+    "alias": "Ostrov Man",
+    "nazev_sk": "Ostrov Man"
+  },
+  {
+    "kod": "IN",
+    "kod3": "IND",
+    "cislo": "356",
+    "nazev": "Indie",
+    "plny_nazev": "Indická republika",
+    "predvolba": "+91",
+    "eu": false,
+    "nazev_sk": "India"
+  },
+  {
+    "kod": "IO",
+    "kod3": "IOT",
+    "cislo": "086",
+    "nazev": "Britské indickooceánské území",
+    "plny_nazev": "Britské území v Indickém oceánu",
+    "predvolba": "+246",
+    "eu": false,
+    "nazev_sk": "Britské indickooceánske územie"
+  },
+  {
+    "kod": "IQ",
+    "kod3": "IRQ",
+    "cislo": "368",
+    "nazev": "Irák",
+    "plny_nazev": "Irácká republika",
+    "predvolba": "+964",
+    "eu": false,
+    "nazev_sk": "Irak"
+  },
+  {
+    "kod": "IR",
+    "kod3": "IRN",
+    "cislo": "364",
+    "nazev": "Írán",
+    "plny_nazev": "Íránská islámská republika",
+    "predvolba": "+98",
+    "eu": false,
+    "nazev_sk": "Irán"
+  },
+  {
+    "kod": "IS",
+    "kod3": "ISL",
+    "cislo": "352",
+    "nazev": "Island",
+    "plny_nazev": "Islandská republika",
+    "predvolba": "+354",
+    "eu": false
+  },
+  {
+    "kod": "IT",
+    "kod3": "ITA",
+    "cislo": "380",
+    "nazev": "Itálie",
+    "plny_nazev": "Italská republika",
+    "predvolba": "+39",
+    "eu": true,
+    "nazev_sk": "Taliansko"
+  },
+  {
+    "kod": "JE",
+    "kod3": "JEY",
+    "cislo": "832",
+    "nazev": "Jersey",
+    "plny_nazev": "Bailiwick Jersey",
+    "predvolba": "+44",
+    "eu": false
+  },
+  {
+    "kod": "JM",
+    "kod3": "JAM",
+    "cislo": "388",
+    "nazev": "Jamajka",
+    "plny_nazev": "Jamajka",
+    "predvolba": "+1",
+    "eu": false
+  },
+  {
+    "kod": "JO",
+    "kod3": "JOR",
+    "cislo": "400",
+    "nazev": "Jordánsko",
+    "plny_nazev": "Jordánské hášimovské království",
+    "predvolba": "+962",
+    "eu": false
+  },
+  {
+    "kod": "JP",
+    "kod3": "JPN",
+    "cislo": "392",
+    "nazev": "Japonsko",
+    "plny_nazev": "Japonsko",
+    "predvolba": "+81",
+    "eu": false
+  },
+  {
+    "kod": "KE",
+    "kod3": "KEN",
+    "cislo": "404",
+    "nazev": "Keňa",
+    "plny_nazev": "Keňská republika",
+    "predvolba": "+254",
+    "eu": false
+  },
+  {
+    "kod": "KG",
+    "kod3": "KGZ",
+    "cislo": "417",
+    "nazev": "Kyrgyzstán",
+    "plny_nazev": "Kyrgyzská republika",
+    "predvolba": "+996",
+    "eu": false,
+    "nazev_sk": "Kirgizsko"
+  },
+  {
+    "kod": "KH",
+    "kod3": "KHM",
+    "cislo": "116",
+    "nazev": "Kambodža",
+    "plny_nazev": "Kambodžské království",
+    "predvolba": "+855",
+    "eu": false
+  },
+  {
+    "kod": "KI",
+    "kod3": "KIR",
+    "cislo": "296",
+    "nazev": "Kiribati",
+    "plny_nazev": "Republika Kiribati",
+    "predvolba": "+686",
+    "eu": false
+  },
+  {
+    "kod": "KM",
+    "kod3": "COM",
+    "cislo": "174",
+    "nazev": "Komory",
+    "plny_nazev": "Komorský svaz",
+    "predvolba": "+269",
+    "eu": false
+  },
+  {
+    "kod": "KN",
+    "kod3": "KNA",
+    "cislo": "659",
+    "nazev": "Svatý Kryštof a Nevis",
+    "plny_nazev": "Federace Svatý Kryštof a Nevis",
+    "predvolba": "+1",
+    "eu": false,
+    "nazev_sk": "Svätý Krištof a Nevis"
+  },
+  {
+    "kod": "KP",
+    "kod3": "PRK",
+    "cislo": "408",
+    "nazev": "Korejská lidově demokratická republika",
+    "plny_nazev": "Korejská lidově demokratická republika",
+    "predvolba": "+850",
+    "eu": false,
+    "alias": "Severní Korea",
+    "nazev_sk": "Severná Kórea"
+  },
+  {
+    "kod": "KR",
+    "kod3": "KOR",
+    "cislo": "410",
+    "nazev": "Korejská republika",
+    "plny_nazev": "Korejská republika",
+    "predvolba": "+82",
+    "eu": false,
+    "alias": "Jižní Korea",
+    "nazev_sk": "Južná Kórea"
+  },
+  {
+    "kod": "KW",
+    "kod3": "KWT",
+    "cislo": "414",
+    "nazev": "Kuvajt",
+    "plny_nazev": "Kuvajtský stát",
+    "predvolba": "+965",
+    "eu": false
+  },
+  {
+    "kod": "KY",
+    "kod3": "CYM",
+    "cislo": "136",
+    "nazev": "Kajmanské ostrovy",
+    "plny_nazev": "Kajmanské ostrovy",
+    "predvolba": "+1",
+    "eu": false,
+    "nazev_sk": "Kajmanie ostrovy"
+  },
+  {
+    "kod": "KZ",
+    "kod3": "KAZ",
+    "cislo": "398",
+    "nazev": "Kazachstán",
+    "plny_nazev": "Republika Kazachstán",
+    "predvolba": "+7",
+    "eu": false,
+    "nazev_sk": "Kazachstan"
+  },
+  {
+    "kod": "LA",
+    "kod3": "LAO",
+    "cislo": "418",
+    "nazev": "Laos",
+    "plny_nazev": "Laoská lidově demokratická republika",
+    "predvolba": "+856",
+    "eu": false
+  },
+  {
+    "kod": "LB",
+    "kod3": "LBN",
+    "cislo": "422",
+    "nazev": "Libanon",
+    "plny_nazev": "Libanonská republika",
+    "predvolba": "+961",
+    "eu": false
+  },
+  {
+    "kod": "LC",
+    "kod3": "LCA",
+    "cislo": "662",
+    "nazev": "Svatá Lucie",
+    "plny_nazev": "Svatá Lucie",
+    "predvolba": "+1",
+    "eu": false,
+    "nazev_sk": "Svätá Lucia"
+  },
+  {
+    "kod": "LI",
+    "kod3": "LIE",
+    "cislo": "438",
+    "nazev": "Lichtenštejnsko",
+    "plny_nazev": "Lichtenštejnské knížectví",
+    "predvolba": "+423",
+    "eu": false,
+    "nazev_sk": "Lichtenštajnsko"
+  },
+  {
+    "kod": "LK",
+    "kod3": "LKA",
+    "cislo": "144",
+    "nazev": "Šrí Lanka",
+    "plny_nazev": "Šrílanská demokratická socialistická republika",
+    "predvolba": "+94",
+    "eu": false,
+    "alias": "Srí Lanka",
+    "nazev_sk": "Srí Lanka"
+  },
+  {
+    "kod": "LR",
+    "kod3": "LBR",
+    "cislo": "430",
+    "nazev": "Libérie",
+    "plny_nazev": "Liberijská republika",
+    "predvolba": "+231",
+    "eu": false,
+    "nazev_sk": "Libéria"
+  },
+  {
+    "kod": "LS",
+    "kod3": "LSO",
+    "cislo": "426",
+    "nazev": "Lesotho",
+    "plny_nazev": "Lesothské království",
+    "predvolba": "+266",
+    "eu": false
+  },
+  {
+    "kod": "LT",
+    "kod3": "LTU",
+    "cislo": "440",
+    "nazev": "Litva",
+    "plny_nazev": "Litevská republika",
+    "predvolba": "+370",
+    "eu": true
+  },
+  {
+    "kod": "LU",
+    "kod3": "LUX",
+    "cislo": "442",
+    "nazev": "Lucembursko",
+    "plny_nazev": "Lucemburské velkovévodství",
+    "predvolba": "+352",
+    "eu": true,
+    "nazev_sk": "Luxembursko"
+  },
+  {
+    "kod": "LV",
+    "kod3": "LVA",
+    "cislo": "428",
+    "nazev": "Lotyšsko",
+    "plny_nazev": "Lotyšská republika",
+    "predvolba": "+371",
+    "eu": true
+  },
+  {
+    "kod": "LY",
+    "kod3": "LBY",
+    "cislo": "434",
+    "nazev": "Libye",
+    "plny_nazev": "Libyjský stát",
+    "predvolba": "+218",
+    "eu": false,
+    "nazev_sk": "Líbya"
+  },
+  {
+    "kod": "MA",
+    "kod3": "MAR",
+    "cislo": "504",
+    "nazev": "Maroko",
+    "plny_nazev": "Marocké království",
+    "predvolba": "+212",
+    "eu": false
+  },
+  {
+    "kod": "MC",
+    "kod3": "MCO",
+    "cislo": "492",
+    "nazev": "Monako",
+    "plny_nazev": "Monacké knížectví",
+    "predvolba": "+377",
+    "eu": false
+  },
+  {
+    "kod": "MD",
+    "kod3": "MDA",
+    "cislo": "498",
+    "nazev": "Moldavsko",
+    "plny_nazev": "Moldavská republika",
+    "predvolba": "+373",
+    "eu": false
+  },
+  {
+    "kod": "ME",
+    "kod3": "MNE",
+    "cislo": "499",
+    "nazev": "Černá Hora",
+    "plny_nazev": "Černá Hora",
+    "predvolba": "+382",
+    "eu": false,
+    "nazev_sk": "Čierna Hora"
+  },
+  {
+    "kod": "MF",
+    "kod3": "MAF",
+    "cislo": "663",
+    "nazev": "Svatý Martin (FR)",
+    "plny_nazev": "Společenství Svatý Martin",
+    "predvolba": "+590",
+    "eu": false,
+    "alias": "Svatý Martin (Francie)",
+    "nazev_sk": "Svätý Martin (fr.)"
+  },
+  {
+    "kod": "MG",
+    "kod3": "MDG",
+    "cislo": "450",
+    "nazev": "Madagaskar",
+    "plny_nazev": "Madagaskarská republika",
+    "predvolba": "+261",
+    "eu": false
+  },
+  {
+    "kod": "MH",
+    "kod3": "MHL",
+    "cislo": "584",
+    "nazev": "Marshallovy ostrovy",
+    "plny_nazev": "Republika Marshallovy ostrovy",
+    "predvolba": "+692",
+    "eu": false,
+    "nazev_sk": "Marshallove ostrovy"
+  },
+  {
+    "kod": "MK",
+    "kod3": "MKD",
+    "cislo": "807",
+    "nazev": "Severní Makedonie",
+    "plny_nazev": "Republika Severní Makedonie",
+    "predvolba": "+389",
+    "eu": false,
+    "nazev_sk": "Severné Macedónsko"
+  },
+  {
+    "kod": "ML",
+    "kod3": "MLI",
+    "cislo": "466",
+    "nazev": "Mali",
+    "plny_nazev": "Republika Mali",
+    "predvolba": "+223",
+    "eu": false
+  },
+  {
+    "kod": "MM",
+    "kod3": "MMR",
+    "cislo": "104",
+    "nazev": "Myanmar",
+    "plny_nazev": "Republika Myanmarský svaz",
+    "predvolba": "+95",
+    "eu": false,
+    "alias": "Myanmar (Barma)",
+    "nazev_sk": "Mjanmarsko"
+  },
+  {
+    "kod": "MN",
+    "kod3": "MNG",
+    "cislo": "496",
+    "nazev": "Mongolsko",
+    "plny_nazev": "Mongolsko",
+    "predvolba": "+976",
+    "eu": false
+  },
+  {
+    "kod": "MO",
+    "kod3": "MAC",
+    "cislo": "446",
+    "nazev": "Macao",
+    "plny_nazev": "Zvláštní administrativní oblast Čínské lidové republiky Macao",
+    "predvolba": "+853",
+    "eu": false,
+    "alias": "Macao – ZAO Číny",
+    "nazev_sk": "Macao – OAO Číny"
+  },
+  {
+    "kod": "MP",
+    "kod3": "MNP",
+    "cislo": "580",
+    "nazev": "Severní Mariany",
+    "plny_nazev": "Společenství Severní Mariany",
+    "predvolba": "+1",
+    "eu": false,
+    "nazev_sk": "Severné Mariány"
+  },
+  {
+    "kod": "MQ",
+    "kod3": "MTQ",
+    "cislo": "474",
+    "nazev": "Martinik",
+    "plny_nazev": "Martinik",
+    "predvolba": "+596",
+    "eu": false
+  },
+  {
+    "kod": "MR",
+    "kod3": "MRT",
+    "cislo": "478",
+    "nazev": "Mauritánie",
+    "plny_nazev": "Mauritánská islámská republika",
+    "predvolba": "+222",
+    "eu": false,
+    "nazev_sk": "Mauritánia"
+  },
+  {
+    "kod": "MS",
+    "kod3": "MSR",
+    "cislo": "500",
+    "nazev": "Montserrat",
+    "plny_nazev": "Montserrat",
+    "predvolba": "+1",
+    "eu": false
+  },
+  {
+    "kod": "MT",
+    "kod3": "MLT",
+    "cislo": "470",
+    "nazev": "Malta",
+    "plny_nazev": "Maltská republika",
+    "predvolba": "+356",
+    "eu": true
+  },
+  {
+    "kod": "MU",
+    "kod3": "MUS",
+    "cislo": "480",
+    "nazev": "Mauricius",
+    "plny_nazev": "Mauricijská republika",
+    "predvolba": "+230",
+    "eu": false,
+    "nazev_sk": "Maurícius"
+  },
+  {
+    "kod": "MV",
+    "kod3": "MDV",
+    "cislo": "462",
+    "nazev": "Maledivy",
+    "plny_nazev": "Maledivská republika",
+    "predvolba": "+960",
+    "eu": false,
+    "nazev_sk": "Maldivy"
+  },
+  {
+    "kod": "MW",
+    "kod3": "MWI",
+    "cislo": "454",
+    "nazev": "Malawi",
+    "plny_nazev": "Malawiská republika",
+    "predvolba": "+265",
+    "eu": false
+  },
+  {
+    "kod": "MX",
+    "kod3": "MEX",
+    "cislo": "484",
+    "nazev": "Mexiko",
+    "plny_nazev": "Spojené státy mexické",
+    "predvolba": "+52",
+    "eu": false
+  },
+  {
+    "kod": "MY",
+    "kod3": "MYS",
+    "cislo": "458",
+    "nazev": "Malajsie",
+    "plny_nazev": "Malajsie",
+    "predvolba": "+60",
+    "eu": false,
+    "nazev_sk": "Malajzia"
+  },
+  {
+    "kod": "MZ",
+    "kod3": "MOZ",
+    "cislo": "508",
+    "nazev": "Mosambik",
+    "plny_nazev": "Mosambická republika",
+    "predvolba": "+258",
+    "eu": false,
+    "nazev_sk": "Mozambik"
+  },
+  {
+    "kod": "NA",
+    "kod3": "NAM",
+    "cislo": "516",
+    "nazev": "Namibie",
+    "plny_nazev": "Namibijská republika",
+    "predvolba": "+264",
+    "eu": false,
+    "nazev_sk": "Namíbia"
+  },
+  {
+    "kod": "NC",
+    "kod3": "NCL",
+    "cislo": "540",
+    "nazev": "Nová Kaledonie",
+    "plny_nazev": "Nová Kaledonie",
+    "predvolba": "+687",
+    "eu": false,
+    "nazev_sk": "Nová Kaledónia"
+  },
+  {
+    "kod": "NE",
+    "kod3": "NER",
+    "cislo": "562",
+    "nazev": "Niger",
+    "plny_nazev": "Nigerská republika",
+    "predvolba": "+227",
+    "eu": false
+  },
+  {
+    "kod": "NF",
+    "kod3": "NFK",
+    "cislo": "574",
+    "nazev": "Norfolk",
+    "plny_nazev": "Území Norfolk",
+    "predvolba": "+672",
+    "eu": false
+  },
+  {
+    "kod": "NG",
+    "kod3": "NGA",
+    "cislo": "566",
+    "nazev": "Nigérie",
+    "plny_nazev": "Nigerijská federativní republika",
+    "predvolba": "+234",
+    "eu": false,
+    "nazev_sk": "Nigéria"
+  },
+  {
+    "kod": "NI",
+    "kod3": "NIC",
+    "cislo": "558",
+    "nazev": "Nikaragua",
+    "plny_nazev": "Nikaragujská republika",
+    "predvolba": "+505",
+    "eu": false
+  },
+  {
+    "kod": "NL",
+    "kod3": "NLD",
+    "cislo": "528",
+    "nazev": "Nizozemské království",
+    "plny_nazev": "Nizozemské království",
+    "predvolba": "+31",
+    "eu": true,
+    "alias": "Nizozemsko",
+    "nazev_sk": "Holandsko"
+  },
+  {
+    "kod": "NO",
+    "kod3": "NOR",
+    "cislo": "578",
+    "nazev": "Norsko",
+    "plny_nazev": "Norské království",
+    "predvolba": "+47",
+    "eu": false,
+    "nazev_sk": "Nórsko"
+  },
+  {
+    "kod": "NP",
+    "kod3": "NPL",
+    "cislo": "524",
+    "nazev": "Nepál",
+    "plny_nazev": "Nepálská federativní demokratická republika",
+    "predvolba": "+977",
+    "eu": false
+  },
+  {
+    "kod": "NR",
+    "kod3": "NRU",
+    "cislo": "520",
+    "nazev": "Nauru",
+    "plny_nazev": "Republika Nauru",
+    "predvolba": "+674",
+    "eu": false
+  },
+  {
+    "kod": "NU",
+    "kod3": "NIU",
+    "cislo": "570",
+    "nazev": "Niue",
+    "plny_nazev": "Niue",
+    "predvolba": "+683",
+    "eu": false
+  },
+  {
+    "kod": "NZ",
+    "kod3": "NZL",
+    "cislo": "554",
+    "nazev": "Nový Zéland",
+    "plny_nazev": "Nový Zéland",
+    "predvolba": "+64",
+    "eu": false
+  },
+  {
+    "kod": "OM",
+    "kod3": "OMN",
+    "cislo": "512",
+    "nazev": "Omán",
+    "plny_nazev": "Sultanát Omán",
+    "predvolba": "+968",
+    "eu": false
+  },
+  {
+    "kod": "PA",
+    "kod3": "PAN",
+    "cislo": "591",
+    "nazev": "Panama",
+    "plny_nazev": "Panamská republika",
+    "predvolba": "+507",
+    "eu": false
+  },
+  {
+    "kod": "PE",
+    "kod3": "PER",
+    "cislo": "604",
+    "nazev": "Peru",
+    "plny_nazev": "Peruánská republika",
+    "predvolba": "+51",
+    "eu": false
+  },
+  {
+    "kod": "PF",
+    "kod3": "PYF",
+    "cislo": "258",
+    "nazev": "Francouzská Polynésie",
+    "plny_nazev": "Francouzská Polynésie",
+    "predvolba": "+689",
+    "eu": false,
+    "nazev_sk": "Francúzska Polynézia"
+  },
+  {
+    "kod": "PG",
+    "kod3": "PNG",
+    "cislo": "598",
+    "nazev": "Papua Nová Guinea",
+    "plny_nazev": "Nezávislý stát Papua Nová Guinea",
+    "predvolba": "+675",
+    "eu": false,
+    "alias": "Papua-Nová Guinea",
+    "nazev_sk": "Papua-Nová Guinea"
+  },
+  {
+    "kod": "PH",
+    "kod3": "PHL",
+    "cislo": "608",
+    "nazev": "Filipíny",
+    "plny_nazev": "Filipínská republika",
+    "predvolba": "+63",
+    "eu": false
+  },
+  {
+    "kod": "PK",
+    "kod3": "PAK",
+    "cislo": "586",
+    "nazev": "Pákistán",
+    "plny_nazev": "Pákistánská islámská republika",
+    "predvolba": "+92",
+    "eu": false,
+    "nazev_sk": "Pakistan"
+  },
+  {
+    "kod": "PL",
+    "kod3": "POL",
+    "cislo": "616",
+    "nazev": "Polsko",
+    "plny_nazev": "Polská republika",
+    "predvolba": "+48",
+    "eu": true,
+    "nazev_sk": "Poľsko"
+  },
+  {
+    "kod": "PM",
+    "kod3": "SPM",
+    "cislo": "666",
+    "nazev": "Saint Pierre a Miquelon",
+    "plny_nazev": "Územní společenství Saint Pierre a Miquelon",
+    "predvolba": "+508",
+    "eu": false,
+    "alias": "Saint-Pierre a Miquelon"
+  },
+  {
+    "kod": "PN",
+    "kod3": "PCN",
+    "cislo": "612",
+    "nazev": "Pitcairn",
+    "plny_nazev": "Pitcairnovy ostrovy",
+    "predvolba": "",
+    "eu": false,
+    "alias": "Pitcairnovy ostrovy",
+    "nazev_sk": "Pitcairnove ostrovy"
+  },
+  {
+    "kod": "PR",
+    "kod3": "PRI",
+    "cislo": "630",
+    "nazev": "Portoriko",
+    "plny_nazev": "Portorické společenství",
+    "predvolba": "+1",
+    "eu": false
+  },
+  {
+    "kod": "PS",
+    "kod3": "PSE",
+    "cislo": "275",
+    "nazev": "Palestina",
+    "plny_nazev": "Palestinská autonomní území",
+    "predvolba": "+970",
+    "eu": false,
+    "alias": "Palestinská území",
+    "nazev_sk": "Palestínske územia"
+  },
+  {
+    "kod": "PT",
+    "kod3": "PRT",
+    "cislo": "620",
+    "nazev": "Portugalsko",
+    "plny_nazev": "Portugalská republika",
+    "predvolba": "+351",
+    "eu": true
+  },
+  {
+    "kod": "PW",
+    "kod3": "PLW",
+    "cislo": "585",
+    "nazev": "Palau",
+    "plny_nazev": "Republika Palau",
+    "predvolba": "+680",
+    "eu": false
+  },
+  {
+    "kod": "PY",
+    "kod3": "PRY",
+    "cislo": "600",
+    "nazev": "Paraguay",
+    "plny_nazev": "Paraguayská republika",
+    "predvolba": "+595",
+    "eu": false,
+    "nazev_sk": "Paraguaj"
+  },
+  {
+    "kod": "QA",
+    "kod3": "QAT",
+    "cislo": "634",
+    "nazev": "Katar",
+    "plny_nazev": "Stát Katar",
+    "predvolba": "+974",
+    "eu": false
+  },
+  {
+    "kod": "RE",
+    "kod3": "REU",
+    "cislo": "638",
+    "nazev": "Réunion",
+    "plny_nazev": "Region Réunion",
+    "predvolba": "+262",
+    "eu": false
+  },
+  {
+    "kod": "RO",
+    "kod3": "ROU",
+    "cislo": "642",
+    "nazev": "Rumunsko",
+    "plny_nazev": "Rumunsko",
+    "predvolba": "+40",
+    "eu": true
+  },
+  {
+    "kod": "RS",
+    "kod3": "SRB",
+    "cislo": "688",
+    "nazev": "Srbsko",
+    "plny_nazev": "Srbská republika",
+    "predvolba": "+381",
+    "eu": false
+  },
+  {
+    "kod": "RU",
+    "kod3": "RUS",
+    "cislo": "643",
+    "nazev": "Rusko",
+    "plny_nazev": "Ruská federace",
+    "predvolba": "+7",
+    "eu": false
+  },
+  {
+    "kod": "RW",
+    "kod3": "RWA",
+    "cislo": "646",
+    "nazev": "Rwanda",
+    "plny_nazev": "Rwandská republika",
+    "predvolba": "+250",
+    "eu": false
+  },
+  {
+    "kod": "SA",
+    "kod3": "SAU",
+    "cislo": "682",
+    "nazev": "Saúdská Arábie",
+    "plny_nazev": "Království Saúdská Arábie",
+    "predvolba": "+966",
+    "eu": false,
+    "nazev_sk": "Saudská Arábia"
+  },
+  {
+    "kod": "SB",
+    "kod3": "SLB",
+    "cislo": "090",
+    "nazev": "Šalomounovy ostrovy",
+    "plny_nazev": "Šalomounovy ostrovy",
+    "predvolba": "+677",
+    "eu": false,
+    "alias": "Šalamounovy ostrovy",
+    "nazev_sk": "Šalamúnove ostrovy"
+  },
+  {
+    "kod": "SC",
+    "kod3": "SYC",
+    "cislo": "690",
+    "nazev": "Seychely",
+    "plny_nazev": "Seychelská republika",
+    "predvolba": "+248",
+    "eu": false
+  },
+  {
+    "kod": "SD",
+    "kod3": "SDN",
+    "cislo": "729",
+    "nazev": "Súdán",
+    "plny_nazev": "Súdánská republika",
+    "predvolba": "+249",
+    "eu": false,
+    "nazev_sk": "Sudán"
+  },
+  {
+    "kod": "SE",
+    "kod3": "SWE",
+    "cislo": "752",
+    "nazev": "Švédsko",
+    "plny_nazev": "Švédské království",
+    "predvolba": "+46",
+    "eu": true
+  },
+  {
+    "kod": "SG",
+    "kod3": "SGP",
+    "cislo": "702",
+    "nazev": "Singapur",
+    "plny_nazev": "Singapurská republika",
+    "predvolba": "+65",
+    "eu": false
+  },
+  {
+    "kod": "SH",
+    "kod3": "SHN",
+    "cislo": "654",
+    "nazev": "Svatá Helena",
+    "plny_nazev": "Svatá Helena, Ascension a Tristan da Cunha",
+    "predvolba": "+290",
+    "eu": false,
+    "nazev_sk": "Svätá Helena"
+  },
+  {
+    "kod": "SI",
+    "kod3": "SVN",
+    "cislo": "705",
+    "nazev": "Slovinsko",
+    "plny_nazev": "Slovinská republika",
+    "predvolba": "+386",
+    "eu": true
+  },
+  {
+    "kod": "SJ",
+    "kod3": "SJM",
+    "cislo": "744",
+    "nazev": "Špicberky a Jan Mayen",
+    "plny_nazev": "Špicberky a Jan Mayen",
+    "predvolba": "+47",
+    "eu": false,
+    "nazev_sk": "Svalbard a Jan Mayen"
+  },
+  {
+    "kod": "SK",
+    "kod3": "SVK",
+    "cislo": "703",
+    "nazev": "Slovensko",
+    "plny_nazev": "Slovenská republika",
+    "predvolba": "+421",
+    "eu": true
+  },
+  {
+    "kod": "SL",
+    "kod3": "SLE",
+    "cislo": "694",
+    "nazev": "Sierra Leone",
+    "plny_nazev": "Republika Sierra Leone",
+    "predvolba": "+232",
+    "eu": false
+  },
+  {
+    "kod": "SM",
+    "kod3": "SMR",
+    "cislo": "674",
+    "nazev": "San Marino",
+    "plny_nazev": "Republika San Marino",
+    "predvolba": "+378",
+    "eu": false,
+    "nazev_sk": "San Maríno"
+  },
+  {
+    "kod": "SN",
+    "kod3": "SEN",
+    "cislo": "686",
+    "nazev": "Senegal",
+    "plny_nazev": "Senegalská republika",
+    "predvolba": "+221",
+    "eu": false
+  },
+  {
+    "kod": "SO",
+    "kod3": "SOM",
+    "cislo": "706",
+    "nazev": "Somálsko",
+    "plny_nazev": "Somálská federativní republika",
+    "predvolba": "+252",
+    "eu": false
+  },
+  {
+    "kod": "SR",
+    "kod3": "SUR",
+    "cislo": "740",
+    "nazev": "Surinam",
+    "plny_nazev": "Surinamská republika",
+    "predvolba": "+597",
+    "eu": false
+  },
+  {
+    "kod": "SS",
+    "kod3": "SSD",
+    "cislo": "728",
+    "nazev": "Jižní Súdán",
+    "plny_nazev": "Jihosúdánská republika",
+    "predvolba": "+211",
+    "eu": false,
+    "nazev_sk": "Južný Sudán"
+  },
+  {
+    "kod": "ST",
+    "kod3": "STP",
+    "cislo": "678",
+    "nazev": "Svatý Tomáš a Princův ostrov",
+    "plny_nazev": "Demokratická republika Svatý Tomáš a Princův ostrov",
+    "predvolba": "+239",
+    "eu": false,
+    "nazev_sk": "Svätý Tomáš a Princov ostrov"
+  },
+  {
+    "kod": "SV",
+    "kod3": "SLV",
+    "cislo": "222",
+    "nazev": "Salvador",
+    "plny_nazev": "Salvadorská republika",
+    "predvolba": "+503",
+    "eu": false,
+    "nazev_sk": "Salvádor"
+  },
+  {
+    "kod": "SX",
+    "kod3": "SXM",
+    "cislo": "534",
+    "nazev": "Svatý Martin (NL)",
+    "plny_nazev": "Svatý Martin (NL)",
+    "predvolba": "+1",
+    "eu": false,
+    "alias": "Svatý Martin (Nizozemsko)",
+    "nazev_sk": "Svätý Martin (hol.)"
+  },
+  {
+    "kod": "SY",
+    "kod3": "SYR",
+    "cislo": "760",
+    "nazev": "Sýrie",
+    "plny_nazev": "Syrská arabská republika",
+    "predvolba": "+963",
+    "eu": false,
+    "nazev_sk": "Sýria"
+  },
+  {
+    "kod": "SZ",
+    "kod3": "SWZ",
+    "cislo": "748",
+    "nazev": "Svazijsko",
+    "plny_nazev": "Svazijské království",
+    "predvolba": "+268",
+    "eu": false,
+    "alias": "Eswatini",
+    "nazev_sk": "Eswatini"
+  },
+  {
+    "kod": "TC",
+    "kod3": "TCA",
+    "cislo": "796",
+    "nazev": "Turks a Caicos",
+    "plny_nazev": "Ostrovy Turks a Caicos",
+    "predvolba": "+1",
+    "eu": false
+  },
+  {
+    "kod": "TD",
+    "kod3": "TCD",
+    "cislo": "148",
+    "nazev": "Čad",
+    "plny_nazev": "Čadská republika",
+    "predvolba": "+235",
+    "eu": false
+  },
+  {
+    "kod": "TF",
+    "kod3": "ATF",
+    "cislo": "260",
+    "nazev": "Francouzská jižní a antarktická území",
+    "plny_nazev": "Francouzská jižní a antarktická území",
+    "predvolba": "",
+    "eu": false,
+    "alias": "Francouzská jižní území",
+    "nazev_sk": "Francúzske južné a antarktické územia"
+  },
+  {
+    "kod": "TG",
+    "kod3": "TGO",
+    "cislo": "768",
+    "nazev": "Togo",
+    "plny_nazev": "Tožská republika",
+    "predvolba": "+228",
+    "eu": false
+  },
+  {
+    "kod": "TH",
+    "kod3": "THA",
+    "cislo": "764",
+    "nazev": "Thajsko",
+    "plny_nazev": "Thajské království",
+    "predvolba": "+66",
+    "eu": false
+  },
+  {
+    "kod": "TJ",
+    "kod3": "TJK",
+    "cislo": "762",
+    "nazev": "Tádžikistán",
+    "plny_nazev": "Republika Tádžikistán",
+    "predvolba": "+992",
+    "eu": false,
+    "nazev_sk": "Tadžikistan"
+  },
+  {
+    "kod": "TK",
+    "kod3": "TKL",
+    "cislo": "772",
+    "nazev": "Tokelau",
+    "plny_nazev": "Tokelau",
+    "predvolba": "+690",
+    "eu": false
+  },
+  {
+    "kod": "TL",
+    "kod3": "TLS",
+    "cislo": "626",
+    "nazev": "Východní Timor",
+    "plny_nazev": "Demokratická republika Východní Timor",
+    "predvolba": "+670",
+    "eu": false,
+    "nazev_sk": "Východný Timor"
+  },
+  {
+    "kod": "TM",
+    "kod3": "TKM",
+    "cislo": "795",
+    "nazev": "Turkmenistán",
+    "plny_nazev": "Turkmenistán",
+    "predvolba": "+993",
+    "eu": false,
+    "nazev_sk": "Turkménsko"
+  },
+  {
+    "kod": "TN",
+    "kod3": "TUN",
+    "cislo": "788",
+    "nazev": "Tunisko",
+    "plny_nazev": "Tuniská republika",
+    "predvolba": "+216",
+    "eu": false
+  },
+  {
+    "kod": "TO",
+    "kod3": "TON",
+    "cislo": "776",
+    "nazev": "Tonga",
+    "plny_nazev": "Království Tonga",
+    "predvolba": "+676",
+    "eu": false
+  },
+  {
+    "kod": "TR",
+    "kod3": "TUR",
+    "cislo": "792",
+    "nazev": "Turecko",
+    "plny_nazev": "Turecká republika",
+    "predvolba": "+90",
+    "eu": false
+  },
+  {
+    "kod": "TT",
+    "kod3": "TTO",
+    "cislo": "780",
+    "nazev": "Trinidad a Tobago",
+    "plny_nazev": "Republika Trinidad a Tobago",
+    "predvolba": "+1",
+    "eu": false
+  },
+  {
+    "kod": "TV",
+    "kod3": "TUV",
+    "cislo": "798",
+    "nazev": "Tuvalu",
+    "plny_nazev": "Tuvalu",
+    "predvolba": "+688",
+    "eu": false
+  },
+  {
+    "kod": "TW",
+    "kod3": "TWN",
+    "cislo": "158",
+    "nazev": "Tchaj-wan",
+    "plny_nazev": "Tchaj-wan",
+    "predvolba": "+886",
+    "eu": false,
+    "nazev_sk": "Taiwan"
+  },
+  {
+    "kod": "TZ",
+    "kod3": "TZA",
+    "cislo": "834",
+    "nazev": "Tanzanie",
+    "plny_nazev": "Tanzanská sjednocená republika",
+    "predvolba": "+255",
+    "eu": false,
+    "nazev_sk": "Tanzánia"
+  },
+  {
+    "kod": "UA",
+    "kod3": "UKR",
+    "cislo": "804",
+    "nazev": "Ukrajina",
+    "plny_nazev": "Ukrajina",
+    "predvolba": "+380",
+    "eu": false
+  },
+  {
+    "kod": "UG",
+    "kod3": "UGA",
+    "cislo": "800",
+    "nazev": "Uganda",
+    "plny_nazev": "Ugandská republika",
+    "predvolba": "+256",
+    "eu": false
+  },
+  {
+    "kod": "UM",
+    "kod3": "UMI",
+    "cislo": "581",
+    "nazev": "Menší odlehlé ostrovy USA",
+    "plny_nazev": "Menší odlehlé ostrovy USA",
+    "predvolba": "",
+    "eu": false,
+    "nazev_sk": "Menšie odľahlé ostrovy USA"
+  },
+  {
+    "kod": "US",
+    "kod3": "USA",
+    "cislo": "840",
+    "nazev": "Spojené státy",
+    "plny_nazev": "Spojené státy americké",
+    "predvolba": "+1",
+    "eu": false,
+    "nazev_sk": "Spojené štáty"
+  },
+  {
+    "kod": "UY",
+    "kod3": "URY",
+    "cislo": "858",
+    "nazev": "Uruguay",
+    "plny_nazev": "Uruguayská východní republika",
+    "predvolba": "+598",
+    "eu": false,
+    "nazev_sk": "Uruguaj"
+  },
+  {
+    "kod": "UZ",
+    "kod3": "UZB",
+    "cislo": "860",
+    "nazev": "Uzbekistán",
+    "plny_nazev": "Republika Uzbekistán",
+    "predvolba": "+998",
+    "eu": false,
+    "nazev_sk": "Uzbekistan"
+  },
+  {
+    "kod": "VA",
+    "kod3": "VAT",
+    "cislo": "336",
+    "nazev": "Vatikán",
+    "plny_nazev": "Vatikánský městský stát",
+    "predvolba": "+39",
+    "eu": false
+  },
+  {
+    "kod": "VC",
+    "kod3": "VCT",
+    "cislo": "670",
+    "nazev": "Svatý Vincenc a Grenadiny",
+    "plny_nazev": "Svatý Vincenc a Grenadiny",
+    "predvolba": "+1",
+    "eu": false,
+    "nazev_sk": "Svätý Vincent a Grenadíny"
+  },
+  {
+    "kod": "VE",
+    "kod3": "VEN",
+    "cislo": "862",
+    "nazev": "Venezuela",
+    "plny_nazev": "Bolívarovská republika Venezuela",
+    "predvolba": "+58",
+    "eu": false
+  },
+  {
+    "kod": "VG",
+    "kod3": "VGB",
+    "cislo": "092",
+    "nazev": "Britské Panenské ostrovy",
+    "plny_nazev": "Britské Panenské ostrovy",
+    "predvolba": "+1",
+    "eu": false
+  },
+  {
+    "kod": "VI",
+    "kod3": "VIR",
+    "cislo": "850",
+    "nazev": "Americké Panenské ostrovy",
+    "plny_nazev": "Americké Panenské ostrovy",
+    "predvolba": "+1",
+    "eu": false
+  },
+  {
+    "kod": "VN",
+    "kod3": "VNM",
+    "cislo": "704",
+    "nazev": "Vietnam",
+    "plny_nazev": "Vietnamská socialistická republika",
+    "predvolba": "+84",
+    "eu": false
+  },
+  {
+    "kod": "VU",
+    "kod3": "VUT",
+    "cislo": "548",
+    "nazev": "Vanuatu",
+    "plny_nazev": "Republika Vanuatu",
+    "predvolba": "+678",
+    "eu": false
+  },
+  {
+    "kod": "WF",
+    "kod3": "WLF",
+    "cislo": "876",
+    "nazev": "Wallis a Futuna",
+    "plny_nazev": "Teritorium Wallisovy ostrovy a Futuna",
+    "predvolba": "+681",
+    "eu": false
+  },
+  {
+    "kod": "WS",
+    "kod3": "WSM",
+    "cislo": "882",
+    "nazev": "Samoa",
+    "plny_nazev": "Nezávislý stát Samoa",
+    "predvolba": "+685",
+    "eu": false
+  },
+  {
+    "kod": "YE",
+    "kod3": "YEM",
+    "cislo": "887",
+    "nazev": "Jemen",
+    "plny_nazev": "Jemenská republika",
+    "predvolba": "+967",
+    "eu": false
+  },
+  {
+    "kod": "YT",
+    "kod3": "MYT",
+    "cislo": "175",
+    "nazev": "Mayotte",
+    "plny_nazev": "Departement Mayotte",
+    "predvolba": "+262",
+    "eu": false
+  },
+  {
+    "kod": "ZA",
+    "kod3": "ZAF",
+    "cislo": "710",
+    "nazev": "Jižní Afrika",
+    "plny_nazev": "Jihoafrická republika",
+    "predvolba": "+27",
+    "eu": false,
+    "alias": "Jihoafrická republika",
+    "nazev_sk": "Južná Afrika"
+  },
+  {
+    "kod": "ZM",
+    "kod3": "ZMB",
+    "cislo": "894",
+    "nazev": "Zambie",
+    "plny_nazev": "Zambijská republika",
+    "predvolba": "+260",
+    "eu": false,
+    "nazev_sk": "Zambia"
+  },
+  {
+    "kod": "ZW",
+    "kod3": "ZWE",
+    "cislo": "716",
+    "nazev": "Zimbabwe",
+    "plny_nazev": "Zimbabwská republika",
+    "predvolba": "+263",
+    "eu": false
+  }
+]

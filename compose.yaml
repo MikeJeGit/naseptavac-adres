@@ -1,0 +1,14 @@
+services:
+  naseptavac:
+    build: .
+    ports:
+      - "127.0.0.1:3070:3070"
+    volumes:
+      - adresy:/app/data
+    environment:
+      CORS_DOMENY: ""   # weby, které smí API volat z prohlížeče, třeba "example.cz"
+      ZA_PROXY: "0"     # 1, když před službou stojí nginx, který posílá X-Real-IP
+      STAHNI_SK: "0"    # "1" při startu stáhne i slovenské adresy (asi 160 MB)
+    restart: unless-stopped
+volumes:
+  adresy:

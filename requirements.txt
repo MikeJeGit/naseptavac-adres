@@ -1,0 +1,2 @@
+phonenumberslite==9.0.46
+dnspython>=2.6,<3

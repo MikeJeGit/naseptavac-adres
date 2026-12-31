@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="cs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Našeptávač: ukázka</title>
+<style>
+  :root { --papir: #f4f6f3; --list: #fff; --text: #17211b; --tlumeny: #56645b; --linka: #cdd6cf; --pole-okraj: #93a097; --pole-bg: #fff; --akcent: #1d6b45; }
+  @media (prefers-color-scheme: dark) {
+    :root { --papir: #0f172a; --list: #1e293b; --text: #f1f5f9; --tlumeny: #94a3b8; --linka: #334155; --pole-okraj: #475569; --pole-bg: #0f172a; --akcent: #15803d; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--papir); color: var(--text); font: 16px/1.5 system-ui, sans-serif; }
+  main { max-width: 1080px; margin: 0 auto; padding: 40px 20px 64px; }
+  h1 { font-size: clamp(28px, 5vw, 40px); line-height: 1.1; letter-spacing: -.02em; margin: 0 0 8px; text-wrap: balance; }
+  h2 { font-size: 17px; margin: 0 0 14px; }
+  header p { margin: 0; color: var(--tlumeny); max-width: 60ch; }
+  .prepinac { display: inline-flex; gap: 4px; margin-top: 18px; padding: 4px; background: var(--list); border: 1px solid var(--linka); border-radius: 10px; }
+  .prepinac button { border: 0; background: transparent; color: var(--text); font: 550 14px/1.2 system-ui, sans-serif; padding: 8px 14px; border-radius: 7px; cursor: pointer; }
+  .prepinac button[aria-pressed="true"] { background: var(--akcent); color: #fff; }
+  .plocha { display: grid; gap: 24px; margin-top: 24px; }
+  .plocha > * { min-width: 0; }
+  @media (min-width: 860px) { .plocha { grid-template-columns: 3fr 2fr; align-items: start; } }
+  form { background: var(--list); border: 1px solid var(--linka); border-radius: 12px; padding: 24px; display: grid; gap: 28px; }
+  fieldset { border: 0; margin: 0; padding: 0; display: grid; gap: 16px; }
+  legend { font-weight: 650; font-size: 17px; padding: 0; margin-bottom: 12px; }
+  form > *, .pole { min-width: 0; }
+  .pole > label { display: block; font-size: 14px; font-weight: 550; margin-bottom: 4px; }
+  .rada { display: grid; gap: 16px; }
+  @media (min-width: 560px) { .rada { grid-template-columns: 1fr 1fr; } }
+  input, select { width: 100%; height: 44px; padding: 0 12px; border: 1px solid var(--pole-okraj); border-radius: 8px; background: var(--pole-bg); color: inherit; font: inherit; }
+  :focus-visible { outline: 2px solid var(--akcent); outline-offset: 1px; }
+  .zkuste { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 0; padding: 0; font-size: 13px; color: var(--tlumeny); }
+  aside { position: sticky; top: 20px; }
+  pre { margin: 0; background: #17211b; color: #dfe9e2; border-radius: 12px; padding: 16px; font: 13px/1.5 ui-monospace, Menlo, monospace; min-height: 220px; max-height: 60vh; overflow: auto; white-space: pre-wrap; overflow-wrap: anywhere; }
+  #dotaz { font: 13px/1.5 ui-monospace, Menlo, monospace; color: var(--tlumeny); margin: 0 0 8px; overflow-wrap: anywhere; }
+  footer { margin-top: 32px; font-size: 14px; color: var(--tlumeny); }
+  a { color: var(--akcent); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1 id="nadpis">Našeptávač pro české a slovenské formuláře</h1>
+    <p id="podnadpis">Pište do políček jako do běžného formuláře. Vedle formuláře (na telefonu pod ním) uvidíte, co stránka dostala ze serveru.</p>
+    <div class="prepinac" role="group" aria-label="Výběr země">
+      <button type="button" data-zeme="CZ" aria-pressed="true">Česko (CZ)</button>
+      <button type="button" data-zeme="SK" aria-pressed="false">Slovensko (SK)</button>
+      <button type="button" data-zeme="CZ,SK" aria-pressed="false">Česko i Slovensko</button>
+    </div>
+  </header>
+  <div class="plocha">
+    <form id="formular" autocomplete="off" onsubmit="return false">
+      <fieldset>
+        <legend data-i18n="leg_kontakt">Kontakt</legend>
+        <div class="pole"><label for="jmeno" data-i18n="lbl_jmeno">Jméno a příjmení</label><input id="jmeno" name="jmeno"><p class="zkuste" data-tip="jmeno">Zkuste: ing. tomas dvorak</p></div>
+        <div class="pole"><label for="adresa" data-i18n="lbl_adresa">Adresa</label><input id="adresa" name="adresa"><p class="zkuste" data-tip="adresa">Zkuste: Vaclavske nam, nebo s překlepem Vodickvoa 10</p></div>
+        <div class="rada">
+          <div class="pole"><label for="email" data-i18n="lbl_email">E-mail</label><input id="email" type="email" name="email"><p class="zkuste" data-tip="email">Zkuste: jan@gamil.cz</p></div>
+          <div class="pole"><label for="tel" data-i18n="lbl_tel">Telefon</label><input id="tel" type="tel" name="tel"><p class="zkuste" data-tip="tel">Zkuste: 123 456 789</p></div>
+        </div>
+        <div class="pole"><label for="ucet" data-i18n="lbl_ucet">Číslo účtu</label><input id="ucet" name="ucet" data-naseptavac="ucet"><p class="zkuste" data-tip="ucet">Zkuste: 19-2000145399/0800</p></div>
+      </fieldset>
+      <fieldset>
+        <legend data-i18n="leg_firma">Fakturace na firmu</legend>
+        <div class="rada">
+          <div class="pole"><label for="ico">IČO</label><input id="ico" name="ico" inputmode="numeric" data-naseptavac="ico"><p class="zkuste" data-tip="ico">Zkuste: 00006947</p></div>
+          <div class="pole"><label for="dic" data-i18n="lbl_dic">DIČ</label><input id="dic" name="dic" data-naseptavac="dic"></div>
+        </div>
+        <div class="pole"><label for="firma" data-i18n="lbl_firma">Název firmy</label><input id="firma" name="firma" data-naseptavac="firma"></div>
+        <div class="pole"><label for="ulice" data-i18n="lbl_ulice">Ulice a číslo</label><input id="ulice" name="f_ulice" data-naseptavac="ulice"></div>
+        <div class="rada">
+          <div class="pole"><label for="mesto" data-i18n="lbl_mesto">Město</label><input id="mesto" name="mesto" data-naseptavac="mesto"></div>
+          <div class="pole"><label for="psc">PSČ</label><input id="psc" name="psc" data-naseptavac="psc"></div>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend data-i18n="leg_dalsi">Další údaje</legend>
+        <div class="rada">
+          <div class="pole"><label for="iban">IBAN</label><input id="iban" name="iban" data-naseptavac="iban"><p class="zkuste" data-tip="iban">Zkuste: CZ65 0800 0000 1920 0014 5399</p></div>
+          <div class="pole"><label for="zeme" data-i18n="lbl_zeme">Země</label><input id="zeme" name="zeme" data-naseptavac="zeme"><p class="zkuste" data-tip="zeme">Zkuste: Holandsko nebo +421</p></div>
+        </div>
+        <div class="rada">
+          <div class="pole"><label for="datovka" data-i18n="lbl_datovka">Datová schránka úřadu</label><input id="datovka" name="datovka" data-naseptavac="datovka"><p class="zkuste" data-tip="datovka">Zkuste: okresní soud brno</p></div>
+          <div class="pole"><label for="nace" data-i18n="lbl_nace">Obor CZ-NACE</label><input id="nace" name="nace" data-naseptavac="nace"><p class="zkuste" data-tip="nace">Zkuste: programování nebo 62.10</p></div>
+        </div>
+      </fieldset>
+    </form>
+    <aside aria-label="Odpověď serveru">
+      <h2 data-i18n="odpoved_nadpis">Odpověď serveru</h2>
+      <p id="dotaz">Zatím žádný dotaz.</p>
+      <pre id="odpoved" tabindex="0"></pre>
+    </aside>
+  </div>
+  <footer>Adresy: RÚIAN (<a href="https://www.cuzk.gov.cz/">ČÚZK</a>, CC BY 4.0) a Register adries (<a href="https://data.gov.sk/">MV SR</a>, CC0 1.0). Firmy: ARES (MF ČR) a RPO (ŠÚ SR, CC BY 4.0). Dotazy se neukládají.</footer>
+</main>
+<script>
+  (function () {
+    var REZIMY = {
+      CZ: {
+        lang: "cs",
+        i18n: {
+          leg_kontakt: "Kontakt", lbl_jmeno: "Jméno a příjmení", lbl_adresa: "Adresa", lbl_email: "E-mail", lbl_tel: "Telefon",
+          lbl_ucet: "Číslo účtu", leg_firma: "Fakturace na firmu", lbl_dic: "DIČ", lbl_firma: "Název firmy", lbl_ulice: "Ulice a číslo",
+          lbl_mesto: "Město", leg_dalsi: "Další údaje", lbl_zeme: "Země", lbl_datovka: "Datová schránka úřadu",
+          lbl_nace: "Obor CZ-NACE", odpoved_nadpis: "Odpověď serveru"
+        },
+        tipy: {
+          jmeno: "Zkuste: ing. tomas dvorak",
+          adresa: "Zkuste: Vaclavske nam, nebo s překlepem Vodickvoa 10",
+          email: "Zkuste: jan@gamil.cz",
+          tel: "Zkuste: 123 456 789",
+          ucet: "Zkuste: 19-2000145399/0800",
+          ico: "Zkuste: 00006947",
+          iban: "Zkuste: CZ65 0800 0000 1920 0014 5399",
+          zeme: "Zkuste: Holandsko nebo +421",
+          datovka: "Zkuste: okresní soud brno",
+          nace: "Zkuste: programování nebo 62.10"
+        }
+      },
+      SK: {
+        lang: "sk",
+        i18n: {
+          leg_kontakt: "Kontakt", lbl_jmeno: "Meno a priezvisko", lbl_adresa: "Adresa", lbl_email: "E-mail", lbl_tel: "Telefón",
+          lbl_ucet: "Číslo účtu", leg_firma: "Fakturácia na firmu", lbl_dic: "IČ DPH / DIČ", lbl_firma: "Názov firmy", lbl_ulice: "Ulica a číslo",
+          lbl_mesto: "Mesto", leg_dalsi: "Ďalšie údaje", lbl_zeme: "Krajina", lbl_datovka: "Elektronická schránka úradu (OVM)",
+          lbl_nace: "Odbor SK NACE", odpoved_nadpis: "Odpoveď servera"
+        },
+        tipy: {
+          jmeno: "Skúste: ing. lubomir kovac",
+          adresa: "Skúste: Hodzovo namestie 1 Bratislava, alebo s preklepom Pribinvoa 2",
+          email: "Skúste: jozef@azte.sk",
+          tel: "Skúste: 0905 123 456 alebo 123 456 789",
+          ucet: "Skúste: 19-2000145399/0900",
+          ico: "Skúste: 35763469 alebo 00151866",
+          iban: "Skúste: SK85 0900 0000 1920 0014 5399",
+          zeme: "Skúste: Taliansko alebo +421",
+          datovka: "Skúste: ministerstvo vnútra",
+          nace: "Skúste: programovanie alebo 62.10"
+        }
+      },
+      "CZ,SK": {
+        lang: "cs",
+        i18n: {
+          leg_kontakt: "Kontakt", lbl_jmeno: "Jméno a příjmení", lbl_adresa: "Adresa (CZ i SK)", lbl_email: "E-mail", lbl_tel: "Telefon",
+          lbl_ucet: "Číslo účtu", leg_firma: "Fakturace na firmu (ARES + RPO)", lbl_dic: "DIČ / IČ DPH", lbl_firma: "Název firmy", lbl_ulice: "Ulice a číslo",
+          lbl_mesto: "Město", leg_dalsi: "Další údaje", lbl_zeme: "Země", lbl_datovka: "Datová / elektronická schránka OVM",
+          lbl_nace: "Obor CZ/SK NACE", odpoved_nadpis: "Odpověď serveru"
+        },
+        tipy: {
+          jmeno: "Zkuste: ing. tomas dvorak nebo lubomir kovac",
+          adresa: "Zkuste: Vaclavske nam nebo Hodzovo namestie Bratislava",
+          email: "Zkuste: jan@gamil.cz nebo jozef@azte.sk",
+          tel: "Zkuste: 777 123 456 nebo 0905 123 456",
+          ucet: "Zkuste: 19-2000145399/0800 nebo /0900",
+          ico: "Zkuste: 00006947 (CZ) nebo 35763469 (SK)",
+          iban: "Zkuste: CZ65 0800... nebo SK85 0900...",
+          zeme: "Zkuste: Holandsko nebo Taliansko",
+          datovka: "Zkuste: okresní soud brno nebo ministerstvo vnútra",
+          nace: "Zkuste: programování nebo programovanie"
+        }
+      }
+    };
+    var form = document.getElementById("formular");
+    var tlacitka = document.querySelectorAll(".prepinac button[data-zeme]");
+    function prepni(z) {
+      var r = REZIMY[z] || REZIMY.CZ;
+      if (z === "CZ") {
+        form.removeAttribute("data-naseptavac-zeme");
+        form.removeAttribute("data-naseptavac-jazyk");
+      } else {
+        form.setAttribute("data-naseptavac-zeme", z);
+        form.setAttribute("data-naseptavac-jazyk", r.lang);
+      }
+      tlacitka.forEach(function (b) { b.setAttribute("aria-pressed", b.getAttribute("data-zeme") === z ? "true" : "false"); });
+      Object.keys(r.i18n).forEach(function (k) {
+        var el = document.querySelector('[data-i18n="' + k + '"]');
+        if (el) el.textContent = r.i18n[k];
+      });
+      Object.keys(r.tipy).forEach(function (k) {
+        var el = document.querySelector('[data-tip="' + k + '"]');
+        if (el) el.textContent = r.tipy[k];
+      });
+    }
+    tlacitka.forEach(function (b) { b.addEventListener("click", function () { prepni(b.getAttribute("data-zeme")); }); });
+
+    // Jen pro ukázku: zachytí odpovědi, které si widget vyžádal, a vypíše je vedle formuláře.
+    var puvodni = window.fetch;
+    window.fetch = function (url) {
+      return puvodni.apply(this, arguments).then(function (r) {
+        r.clone().json().then(function (d) {
+          document.getElementById("dotaz").textContent = "GET " + decodeURIComponent(new URL(url, location.href).pathname + new URL(url, location.href).search);
+          document.getElementById("odpoved").textContent = JSON.stringify(d, null, 2);
+        }).catch(function () {});
+        return r;
+      });
+    };
+  })();
+</script>
+<script src="naseptavac.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+{
+  "AT": {
+    "nazev": "Rakousko",
+    "vzor": "U\\d{8}"
+  },
+  "BE": {
+    "nazev": "Belgie",
+    "vzor": "[01]\\d{9}"
+  },
+  "BG": {
+    "nazev": "Bulharsko",
+    "vzor": "\\d{9,10}"
+  },
+  "CY": {
+    "nazev": "Kypr",
+    "vzor": "\\d{8}[A-Z]"
+  },
+  "CZ": {
+    "nazev": "Česko",
+    "vzor": "\\d{8,10}"
+  },
+  "DE": {
+    "nazev": "Německo",
+    "vzor": "\\d{9}"
+  },
+  "DK": {
+    "nazev": "Dánsko",
+    "vzor": "\\d{8}"
+  },
+  "EE": {
+    "nazev": "Estonsko",
+    "vzor": "\\d{9}"
+  },
+  "EL": {
+    "nazev": "Řecko",
+    "vzor": "\\d{9}"
+  },
+  "ES": {
+    "nazev": "Španělsko",
+    "vzor": "[A-Z0-9]\\d{7}[A-Z0-9]"
+  },
+  "FI": {
+    "nazev": "Finsko",
+    "vzor": "\\d{8}"
+  },
+  "FR": {
+    "nazev": "Francie",
+    "vzor": "[A-HJ-NP-Z0-9]{2}\\d{9}"
+  },
+  "HR": {
+    "nazev": "Chorvatsko",
+    "vzor": "\\d{11}"
+  },
+  "HU": {
+    "nazev": "Maďarsko",
+    "vzor": "\\d{8}"
+  },
+  "IE": {
+    "nazev": "Irsko",
+    "vzor": "(?:\\d{7}[A-Z]{1,2}|\\d[A-Z+*]\\d{5}[A-Z])"
+  },
+  "IT": {
+    "nazev": "Itálie",
+    "vzor": "\\d{11}"
+  },
+  "LT": {
+    "nazev": "Litva",
+    "vzor": "(?:\\d{9}|\\d{12})"
+  },
+  "LU": {
+    "nazev": "Lucembursko",
+    "vzor": "\\d{8}"
+  },
+  "LV": {
+    "nazev": "Lotyšsko",
+    "vzor": "\\d{11}"
+  },
+  "MT": {
+    "nazev": "Malta",
+    "vzor": "\\d{8}"
+  },
+  "NL": {
+    "nazev": "Nizozemsko",
+    "vzor": "\\d{9}B\\d{2}"
+  },
+  "PL": {
+    "nazev": "Polsko",
+    "vzor": "\\d{10}"
+  },
+  "PT": {
+    "nazev": "Portugalsko",
+    "vzor": "\\d{9}"
+  },
+  "RO": {
+    "nazev": "Rumunsko",
+    "vzor": "\\d{2,10}"
+  },
+  "SE": {
+    "nazev": "Švédsko",
+    "vzor": "\\d{12}"
+  },
+  "SI": {
+    "nazev": "Slovinsko",
+    "vzor": "\\d{8}"
+  },
+  "SK": {
+    "nazev": "Slovensko",
+    "vzor": "\\d{10}"
+  },
+  "XI": {
+    "nazev": "Severní Irsko",
+    "vzor": "(?:\\d{9}|\\d{12}|GD\\d{3}|HA\\d{3})"
+  }
+}

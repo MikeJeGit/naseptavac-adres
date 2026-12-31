@@ -1,0 +1,531 @@
+{
+  "overeno_dns": "2026-12-24",
+  "poznamka_poradi": "Jednotný oficiální celosvětový žebříček e-mailových poskytovatelů neexistuje. Pořadí je složeno z více veřejných zdrojů (české prostředí má přednost, světové služby podle veřejně uváděných počtů uživatelů, analýz e-mailové pošty a otevřených seznamů domén, viz DATA_SOURCES.md).",
+  "cz_poradi": [
+    "gmail.com",
+    "seznam.cz",
+    "email.cz",
+    "post.cz",
+    "centrum.cz",
+    "volny.cz",
+    "atlas.cz",
+    "tiscali.cz",
+    "outlook.com",
+    "outlook.cz",
+    "hotmail.com",
+    "live.com",
+    "icloud.com",
+    "me.com",
+    "yahoo.com",
+    "proton.me",
+    "protonmail.com",
+    "azet.sk",
+    "zoznam.sk",
+    "post.sk",
+    "centrum.sk",
+    "gmx.com",
+    "quick.cz",
+    "o2active.cz",
+    "pobox.sk",
+    "atlas.sk",
+    "mail.com",
+    "email.com",
+    "gmx.de",
+    "web.de",
+    "t-online.de",
+    "wp.pl",
+    "onet.pl",
+    "ukr.net",
+    "zoho.com",
+    "tuta.com",
+    "aol.com",
+    "spoluzaci.cz",
+    "stonline.sk",
+    "szm.sk",
+    "sky.com",
+    "startmail.com"
+  ],
+  "poskytovatele": [
+    {
+      "nazev": "Gmail (Google)",
+      "zeme": ["global"],
+      "domeny": ["gmail.com", "googlemail.com"],
+      "zdroj": "microlinkhq/free-email-domains (MIT), mailcheck (MIT)"
+    },
+    {
+      "nazev": "Seznam Email",
+      "zeme": ["CZ"],
+      "domeny": ["seznam.cz", "email.cz", "post.cz", "spoluzaci.cz", "mail.cz"],
+      "zdroj": "microlinkhq/free-email-domains (MIT), DNS ověření"
+    },
+    {
+      "nazev": "Centrum / Atlas / Volný (Economia)",
+      "zeme": ["CZ", "SK"],
+      "domeny": ["centrum.cz", "atlas.cz", "volny.cz", "cbox.cz", "mybox.cz", "razdva.cz", "mujmail.cz", "centrum.sk", "atlas.sk", "post.sk", "pobox.sk"],
+      "zrusene": ["pobox.cz"],
+      "zdroj": "microlinkhq/free-email-domains (MIT), DNS ověření"
+    },
+    {
+      "nazev": "Microsoft Outlook / Hotmail / Live",
+      "zeme": ["global"],
+      "domeny": [
+        "outlook.com", "outlook.cz", "outlook.sk", "outlook.at", "outlook.be", "outlook.cl", "outlook.co.id",
+        "outlook.co.il", "outlook.co.th", "outlook.com.ar", "outlook.com.au", "outlook.com.br", "outlook.com.gr",
+        "outlook.com.tr", "outlook.com.vn", "outlook.de", "outlook.dk", "outlook.es", "outlook.fr", "outlook.hu",
+        "outlook.ie", "outlook.in", "outlook.it", "outlook.jp", "outlook.kr", "outlook.lv", "outlook.my",
+        "outlook.ph", "outlook.pt", "outlook.sa", "outlook.sg",
+        "hotmail.com", "hotmail.cz", "hotmail.sk", "hotmail.at", "hotmail.be", "hotmail.ca", "hotmail.ch",
+        "hotmail.cl", "hotmail.co.il", "hotmail.co.jp", "hotmail.co.kr", "hotmail.co.nz", "hotmail.co.th",
+        "hotmail.co.uk", "hotmail.co.za", "hotmail.com.ar", "hotmail.com.au", "hotmail.com.br", "hotmail.com.hk",
+        "hotmail.com.tr", "hotmail.com.tw", "hotmail.de", "hotmail.dk", "hotmail.es",
+        "hotmail.fi", "hotmail.fr", "hotmail.gr", "hotmail.hu", "hotmail.ie", "hotmail.it", "hotmail.lt",
+        "hotmail.lv", "hotmail.my", "hotmail.nl", "hotmail.no", "hotmail.ph", "hotmail.pt", "hotmail.rs",
+        "hotmail.ru", "hotmail.se", "hotmail.sg",
+        "live.com", "live.at", "live.be", "live.ca", "live.ch", "live.cl", "live.cn", "live.co.uk", "live.co.za",
+        "live.com.ar", "live.com.au", "live.com.mx", "live.com.my", "live.com.ph", "live.com.pt", "live.com.sg",
+        "live.de", "live.dk", "live.fr", "live.hk", "live.ie", "live.in", "live.it", "live.jp", "live.nl",
+        "live.no", "live.ru", "live.se",
+        "msn.com", "windowslive.com"
+      ],
+      "zrusene": ["hotmail.com.mx"],
+      "zdroj": "microlinkhq/free-email-domains (MIT), mailcheck (MIT)"
+    },
+    {
+      "nazev": "Apple iCloud Mail",
+      "zeme": ["global"],
+      "domeny": ["icloud.com", "me.com", "mac.com"],
+      "zdroj": "microlinkhq/free-email-domains (MIT), mailcheck (MIT)"
+    },
+    {
+      "nazev": "Yahoo Mail",
+      "zeme": ["global"],
+      "domeny": [
+        "yahoo.com", "ymail.com", "rocketmail.com", "myyahoo.com",
+        "yahoo.at", "yahoo.be", "yahoo.ca", "yahoo.cl", "yahoo.co.id", "yahoo.co.in", "yahoo.co.jp",
+        "yahoo.co.kr", "yahoo.co.nz", "yahoo.co.th", "yahoo.co.uk", "yahoo.co.za", "yahoo.com.ar",
+        "yahoo.com.au", "yahoo.com.br", "yahoo.com.co", "yahoo.com.hk", "yahoo.com.mx", "yahoo.com.my",
+        "yahoo.com.pe", "yahoo.com.ph", "yahoo.com.sg", "yahoo.com.tr", "yahoo.com.tw", "yahoo.com.ve",
+        "yahoo.com.vn", "yahoo.cz", "yahoo.de", "yahoo.dk", "yahoo.es", "yahoo.fi", "yahoo.fr", "yahoo.gr",
+        "yahoo.ie", "yahoo.in", "yahoo.it", "yahoo.nl", "yahoo.no", "yahoo.pl", "yahoo.pt", "yahoo.ro", "yahoo.se"
+      ],
+      "zdroj": "microlinkhq/free-email-domains (MIT), mailcheck (MIT)"
+    },
+    {
+      "nazev": "AOL Mail",
+      "zeme": ["US", "GB", "DE", "FR"],
+      "domeny": ["aol.com", "aol.co.uk", "aol.de", "aol.fr", "aim.com", "verizon.net"],
+      "zdroj": "microlinkhq/free-email-domains (MIT), mailcheck (MIT)"
+    },
+    {
+      "nazev": "QQ Mail (Tencent)",
+      "zeme": ["CN"],
+      "domeny": ["qq.com", "foxmail.com"],
+      "zdroj": "microlinkhq/free-email-domains (MIT), mailcheck (MIT)"
+    },
+    {
+      "nazev": "NetEase Mail (163 / 126 / Yeah)",
+      "zeme": ["CN"],
+      "domeny": ["163.com", "126.com", "yeah.net"],
+      "zdroj": "microlinkhq/free-email-domains (MIT), mailcheck (MIT)"
+    },
+    {
+      "nazev": "Sina Mail",
+      "zeme": ["CN"],
+      "domeny": ["sina.com", "sina.cn", "vip.sina.com"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Sohu Mail",
+      "zeme": ["CN"],
+      "domeny": ["sohu.com"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Aliyun Mail (Alibaba)",
+      "zeme": ["CN"],
+      "domeny": ["aliyun.com"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "China Telecom 189",
+      "zeme": ["CN"],
+      "domeny": ["189.cn"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "China Mobile 139",
+      "zeme": ["CN"],
+      "domeny": ["139.com"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Naver Mail",
+      "zeme": ["KR"],
+      "domeny": ["naver.com"],
+      "zdroj": "microlinkhq/free-email-domains (MIT), mailcheck (MIT)"
+    },
+    {
+      "nazev": "Daum / Kakao Mail",
+      "zeme": ["KR"],
+      "domeny": ["daum.net", "hanmail.net", "kakao.com"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Nate Mail",
+      "zeme": ["KR"],
+      "domeny": ["nate.com"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "GMX (United Internet)",
+      "zeme": ["DE", "AT", "CH", "global"],
+      "domeny": ["gmx.com", "gmx.de", "gmx.net", "gmx.at", "gmx.ch", "gmx.co.uk", "gmx.fr", "gmx.es", "gmx.us"],
+      "zdroj": "microlinkhq/free-email-domains (MIT), mailcheck (MIT)"
+    },
+    {
+      "nazev": "Web.de (United Internet)",
+      "zeme": ["DE"],
+      "domeny": ["web.de"],
+      "zdroj": "microlinkhq/free-email-domains (MIT), mailcheck (MIT)"
+    },
+    {
+      "nazev": "Mail.com (United Internet)",
+      "zeme": ["global"],
+      "domeny": ["mail.com", "email.com", "usa.com", "post.com", "europe.com"],
+      "zdroj": "microlinkhq/free-email-domains (MIT), mailcheck (MIT)"
+    },
+    {
+      "nazev": "T-Online (Deutsche Telekom)",
+      "zeme": ["DE"],
+      "domeny": ["t-online.de"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Freenet",
+      "zeme": ["DE"],
+      "domeny": ["freenet.de"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Vodafone / Arcor DE",
+      "zeme": ["DE"],
+      "domeny": ["arcor.de", "vodafone.de", "kabelmail.de"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Posteo",
+      "zeme": ["DE", "global"],
+      "domeny": ["posteo.de", "posteo.net"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Mailbox.org",
+      "zeme": ["DE", "global"],
+      "domeny": ["mailbox.org"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Orange / Wanadoo",
+      "zeme": ["FR"],
+      "domeny": ["orange.fr", "wanadoo.fr"],
+      "zdroj": "microlinkhq/free-email-domains (MIT), mailcheck (MIT)"
+    },
+    {
+      "nazev": "Free.fr",
+      "zeme": ["FR"],
+      "domeny": ["free.fr", "aliceadsl.fr"],
+      "zdroj": "microlinkhq/free-email-domains (MIT), mailcheck (MIT)"
+    },
+    {
+      "nazev": "SFR / Neuf",
+      "zeme": ["FR"],
+      "domeny": ["sfr.fr", "neuf.fr", "club-internet.fr"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "La Poste",
+      "zeme": ["FR"],
+      "domeny": ["laposte.net"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Bouygues Telecom (Bbox)",
+      "zeme": ["FR"],
+      "domeny": ["bbox.fr"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Libero Mail",
+      "zeme": ["IT"],
+      "domeny": ["libero.it", "inwind.it", "iol.it", "blu.it"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Virgilio / TIM / Alice IT",
+      "zeme": ["IT"],
+      "domeny": ["virgilio.it", "alice.it", "tim.it", "tin.it"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Tiscali",
+      "zeme": ["CZ", "IT", "GB"],
+      "domeny": ["tiscali.cz", "tiscali.it", "tiscali.co.uk", "worldonline.cz"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Mail.ru (VK)",
+      "zeme": ["RU"],
+      "domeny": ["mail.ru", "inbox.ru", "list.ru", "bk.ru", "internet.ru"],
+      "zdroj": "microlinkhq/free-email-domains (MIT), mailcheck (MIT)"
+    },
+    {
+      "nazev": "Yandex Mail",
+      "zeme": ["RU", "BY", "KZ"],
+      "domeny": ["yandex.ru", "yandex.com", "ya.ru", "yandex.by", "yandex.kz"],
+      "zrusene": ["yandex.ua"],
+      "zdroj": "microlinkhq/free-email-domains (MIT), mailcheck (MIT)"
+    },
+    {
+      "nazev": "Rambler Mail",
+      "zeme": ["RU"],
+      "domeny": ["rambler.ru", "lenta.ru", "autorambler.ru", "ro.ru"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "UOL / BOL",
+      "zeme": ["BR"],
+      "domeny": ["uol.com.br", "bol.com.br"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Terra",
+      "zeme": ["BR"],
+      "domeny": ["terra.com.br"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Globo / iG",
+      "zeme": ["BR"],
+      "domeny": ["globo.com", "ig.com.br"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Rediffmail",
+      "zeme": ["IN"],
+      "domeny": ["rediffmail.com", "rediff.com"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Proton Mail",
+      "zeme": ["CH", "global"],
+      "domeny": ["proton.me", "protonmail.com", "protonmail.ch", "pm.me"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Tuta (Tutanota)",
+      "zeme": ["DE", "global"],
+      "domeny": ["tuta.com", "tuta.io", "tutanota.com", "tutanota.de", "keemail.me"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Zoho Mail",
+      "zeme": ["IN", "global"],
+      "domeny": ["zoho.com", "zohomail.com", "zohomail.eu", "zohomail.in"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Fastmail",
+      "zeme": ["AU", "global"],
+      "domeny": ["fastmail.com", "fastmail.fm", "fastmail.org", "fastmail.net"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Comcast / Xfinity",
+      "zeme": ["US"],
+      "domeny": ["comcast.net"],
+      "zdroj": "microlinkhq/free-email-domains (MIT), mailcheck (MIT)"
+    },
+    {
+      "nazev": "AT&T / SBCGlobal / BellSouth",
+      "zeme": ["US"],
+      "domeny": ["att.net", "sbcglobal.net", "bellsouth.net", "pacbell.net", "ameritech.net"],
+      "zdroj": "microlinkhq/free-email-domains (MIT), mailcheck (MIT)"
+    },
+    {
+      "nazev": "Cox",
+      "zeme": ["US"],
+      "domeny": ["cox.net"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Charter / Spectrum / RoadRunner",
+      "zeme": ["US"],
+      "domeny": ["charter.net", "spectrum.net", "rr.com", "twc.com"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "EarthLink / Optonline / Frontier / Juno",
+      "zeme": ["US"],
+      "domeny": ["earthlink.net", "optonline.net", "frontier.com", "frontiernet.net", "juno.com", "windstream.net"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "BT Internet",
+      "zeme": ["GB"],
+      "domeny": ["btinternet.com", "btopenworld.com"],
+      "zdroj": "microlinkhq/free-email-domains (MIT), mailcheck (MIT)"
+    },
+    {
+      "nazev": "Sky",
+      "zeme": ["GB"],
+      "domeny": ["sky.com"],
+      "zdroj": "microlinkhq/free-email-domains (MIT), mailcheck (MIT)"
+    },
+    {
+      "nazev": "Virgin Media UK",
+      "zeme": ["GB"],
+      "domeny": ["virginmedia.com", "ntlworld.com", "blueyonder.co.uk"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "TalkTalk",
+      "zeme": ["GB"],
+      "domeny": ["talktalk.net"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Wirtualna Polska (WP / o2)",
+      "zeme": ["PL"],
+      "domeny": ["wp.pl", "o2.pl", "tlen.pl", "go2.pl"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Onet Poczta",
+      "zeme": ["PL"],
+      "domeny": ["onet.pl", "op.pl", "poczta.onet.pl", "vp.pl", "autograf.pl"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Interia Poczta",
+      "zeme": ["PL"],
+      "domeny": ["interia.pl", "poczta.fm", "interia.eu"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Gazeta.pl",
+      "zeme": ["PL"],
+      "domeny": ["gazeta.pl"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Azet",
+      "zeme": ["SK"],
+      "domeny": ["azet.sk"],
+      "zdroj": "microlinkhq/free-email-domains (MIT), DNS ověření"
+    },
+    {
+      "nazev": "Zoznam",
+      "zeme": ["SK"],
+      "domeny": ["zoznam.sk"],
+      "zdroj": "microlinkhq/free-email-domains (MIT), DNS ověření"
+    },
+    {
+      "nazev": "Slovenské operátorské a menší schránky",
+      "zeme": ["SK"],
+      "domeny": ["stonline.sk", "szm.sk", "inmail.sk", "chello.sk", "mail.t-com.sk"],
+      "zrusene": ["orangemail.sk"],
+      "zdroj": "DNS ověření"
+    },
+    {
+      "nazev": "O2 / Quick / IOL / Nextra CZ",
+      "zeme": ["CZ"],
+      "domeny": ["quick.cz", "o2active.cz", "iol.cz", "nextra.cz", "t-email.cz"],
+      "zrusene": ["upcmail.cz", "chello.cz", "vodafonemail.cz", "oskar.cz", "klikni.cz", "t-zones.cz"],
+      "zdroj": "microlinkhq/free-email-domains (MIT), DNS ověření"
+    },
+    {
+      "nazev": "Swisscom (Bluewin)",
+      "zeme": ["CH"],
+      "domeny": ["bluewin.ch"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "A1 Telekom Austria (Aon / Chello AT)",
+      "zeme": ["AT"],
+      "domeny": ["aon.at", "a1.net", "chello.at"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Ziggo / KPN / Planet NL",
+      "zeme": ["NL"],
+      "domeny": ["ziggo.nl", "kpnmail.nl", "planet.nl", "hetnet.nl", "home.nl", "xs4all.nl", "chello.nl"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Telenet / Proximus BE",
+      "zeme": ["BE"],
+      "domeny": ["telenet.be", "skynet.be", "proximus.be"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Skandinávští operátoři (Telia / Telenor / Elisa)",
+      "zeme": ["SE", "NO", "FI", "DK"],
+      "domeny": ["telia.com", "online.no", "telenor.no", "kolumbus.fi", "elisa.fi", "mail.dk"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Freemail.hu / Citromail / Indamail",
+      "zeme": ["HU"],
+      "domeny": ["freemail.hu", "citromail.hu", "indamail.hu"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Ukr.net / i.ua / Meta.ua",
+      "zeme": ["UA"],
+      "domeny": ["ukr.net", "i.ua", "meta.ua"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "ABV.bg / Mail.bg",
+      "zeme": ["BG"],
+      "domeny": ["abv.bg", "mail.bg"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "SAPO",
+      "zeme": ["PT"],
+      "domeny": ["sapo.pt"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Movistar / Telefónica ES",
+      "zeme": ["ES"],
+      "domeny": ["telefonica.net", "movistar.es"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Shaw / Rogers / Sympatico / Telus CA",
+      "zeme": ["CA"],
+      "domeny": ["shaw.ca", "rogers.com", "sympatico.ca", "telus.net"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Telstra BigPond / OptusNet AU",
+      "zeme": ["AU"],
+      "domeny": ["bigpond.com", "bigpond.net.au", "optusnet.com.au"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "Japonské schránky (Docomo / SoftBank / au / Nifty / OCN)",
+      "zeme": ["JP"],
+      "domeny": ["docomo.ne.jp", "softbank.ne.jp", "ezweb.ne.jp", "nifty.com", "ocn.ne.jp"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    },
+    {
+      "nazev": "StartMail / Mailfence / Hey / Runbox",
+      "zeme": ["global"],
+      "domeny": ["startmail.com", "mailfence.com", "hey.com", "runbox.com"],
+      "zdroj": "microlinkhq/free-email-domains (MIT)"
+    }
+  ]
+}

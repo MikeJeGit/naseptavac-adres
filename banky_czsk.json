@@ -1,0 +1,436 @@
+{
+  "CZ": {
+    "0100": {
+      "nazev": "Komerční banka, a.s.",
+      "bic": "KOMBCZPP",
+      "certis": true
+    },
+    "0300": {
+      "nazev": "Československá obchodní banka, a. s.",
+      "bic": "CEKOCZPP",
+      "certis": true
+    },
+    "0600": {
+      "nazev": "MONETA Money Bank, a.s.",
+      "bic": "AGBACZPP",
+      "certis": true
+    },
+    "0710": {
+      "nazev": "ČESKÁ NÁRODNÍ BANKA",
+      "bic": "CNBACZPP",
+      "certis": true
+    },
+    "0800": {
+      "nazev": "Česká spořitelna, a.s.",
+      "bic": "GIBACZPX",
+      "certis": true
+    },
+    "2010": {
+      "nazev": "Fio banka, a.s.",
+      "bic": "FIOBCZPP",
+      "certis": true
+    },
+    "2060": {
+      "nazev": "Citfin, spořitelní družstvo",
+      "bic": "CITFCZPP",
+      "certis": true
+    },
+    "2070": {
+      "nazev": "TRINITY BANK a.s.",
+      "bic": "MPUBCZPP",
+      "certis": true
+    },
+    "2100": {
+      "nazev": "ČSOB Hypoteční banka, a.s.",
+      "bic": "",
+      "certis": true
+    },
+    "2200": {
+      "nazev": "Peněžní dům, spořitelní družstvo",
+      "bic": "",
+      "certis": true
+    },
+    "2220": {
+      "nazev": "Artesa, spořitelní družstvo",
+      "bic": "ARTTCZPP",
+      "certis": true
+    },
+    "2250": {
+      "nazev": "Banka CREDITAS a.s.",
+      "bic": "CTASCZ22",
+      "certis": true
+    },
+    "2600": {
+      "nazev": "Citibank Europe plc, organizační složka",
+      "bic": "CITICZPX",
+      "certis": true
+    },
+    "2700": {
+      "nazev": "UniCredit Bank Czech Republic and Slovakia, a.s.",
+      "bic": "BACXCZPP",
+      "certis": true
+    },
+    "3030": {
+      "nazev": "Air Bank a.s.",
+      "bic": "AIRACZPP",
+      "certis": true
+    },
+    "3060": {
+      "nazev": "PKO BP S.A., Czech Branch",
+      "bic": "BPKOCZPP",
+      "certis": true
+    },
+    "3500": {
+      "nazev": "ING Bank N.V.",
+      "bic": "INGBCZPP",
+      "certis": true
+    },
+    "4300": {
+      "nazev": "Národní rozvojová banka, a.s.",
+      "bic": "NROZCZPP",
+      "certis": true
+    },
+    "5500": {
+      "nazev": "Raiffeisenbank a.s.",
+      "bic": "RZBCCZPP",
+      "certis": true
+    },
+    "5800": {
+      "nazev": "J&T BANKA, a.s.",
+      "bic": "JTBPCZPP",
+      "certis": true
+    },
+    "6000": {
+      "nazev": "PPF banka a.s.",
+      "bic": "PMBPCZPP",
+      "certis": true
+    },
+    "6200": {
+      "nazev": "COMMERZBANK Aktiengesellschaft, pobočka Praha",
+      "bic": "COBACZPX",
+      "certis": true
+    },
+    "6210": {
+      "nazev": "mBank S.A., organizační složka",
+      "bic": "BREXCZPP",
+      "certis": true
+    },
+    "6300": {
+      "nazev": "BNP Paribas S.A., pobočka Česká republika",
+      "bic": "GEBACZPP",
+      "certis": true
+    },
+    "6363": {
+      "nazev": "Partners Banka, a.s.",
+      "bic": "PTBNCZPP",
+      "certis": true
+    },
+    "6600": {
+      "nazev": "Banking Circle S.A., Czech Republic",
+      "bic": "",
+      "certis": false
+    },
+    "6700": {
+      "nazev": "Všeobecná úverová banka a.s., pobočka Praha",
+      "bic": "SUBACZPP",
+      "certis": true
+    },
+    "6800": {
+      "nazev": "Sberbank CZ, a.s. v likvidaci",
+      "bic": "VBOECZ2X",
+      "certis": true
+    },
+    "7101": {
+      "nazev": "Penta Bank, a. s., pobočka Česká republika",
+      "bic": "PNTBCZPP",
+      "certis": false
+    },
+    "7910": {
+      "nazev": "Deutsche Bank Aktiengesellschaft Filiale Prag, organizační složka",
+      "bic": "DEUTCZPX",
+      "certis": true
+    },
+    "7950": {
+      "nazev": "Raiffeisen stavební spořitelna a.s.",
+      "bic": "",
+      "certis": true
+    },
+    "7960": {
+      "nazev": "ČSOB Stavební spořitelna, a.s.",
+      "bic": "",
+      "certis": true
+    },
+    "7970": {
+      "nazev": "MONETA Stavební Spořitelna, a.s.",
+      "bic": "",
+      "certis": true
+    },
+    "7990": {
+      "nazev": "Modrá pyramida stavební spořitelna, a.s.",
+      "bic": "",
+      "certis": true
+    },
+    "8030": {
+      "nazev": "Volksbank Raiffeisenbank Nordoberpfalz eG pobočka Cheb",
+      "bic": "GENOCZ21",
+      "certis": true
+    },
+    "8040": {
+      "nazev": "Oberbank AG pobočka Česká republika",
+      "bic": "OBKLCZ2X",
+      "certis": true
+    },
+    "8060": {
+      "nazev": "Stavební spořitelna České spořitelny, a.s.",
+      "bic": "",
+      "certis": true
+    },
+    "8090": {
+      "nazev": "Česká exportní banka, a.s.",
+      "bic": "CZEECZPP",
+      "certis": true
+    },
+    "8150": {
+      "nazev": "HSBC Continental Europe, Czech Republic",
+      "bic": "MIDLCZPP",
+      "certis": true
+    },
+    "8198": {
+      "nazev": "FAS finance company s.r.o.",
+      "bic": "FFCSCZP1",
+      "certis": false
+    },
+    "8220": {
+      "nazev": "Payment execution s.r.o.",
+      "bic": "PAERCZP1",
+      "certis": false
+    },
+    "8250": {
+      "nazev": "Bank of China (CEE) Ltd. Prague Branch",
+      "bic": "BKCHCZPP",
+      "certis": true
+    },
+    "8255": {
+      "nazev": "Bank of Communications Co., Ltd., Prague Branch odštěpný závod",
+      "bic": "COMMCZPP",
+      "certis": true
+    },
+    "8265": {
+      "nazev": "Industrial and Commercial Bank of China Limited, Prague Branch, odštěpný závod",
+      "bic": "ICBKCZPP",
+      "certis": true
+    },
+    "8500": {
+      "nazev": "Multitude Bank p.l.c.",
+      "bic": "",
+      "certis": true
+    },
+    "8610": {
+      "nazev": "Devizová burza a.s.",
+      "bic": "",
+      "certis": true
+    },
+    "8620": {
+      "nazev": "Comgate a.s.",
+      "bic": "",
+      "certis": false
+    },
+    "8660": {
+      "nazev": "PAYMONT, UAB",
+      "bic": "",
+      "certis": true
+    }
+  },
+  "SK": {
+    "0200": {
+      "nazev": "Všeobecná úverová banka, a.s.",
+      "bic": "SUBASKBX",
+      "sips": true
+    },
+    "0600": {
+      "nazev": "MONETA Money Bank, a.s.",
+      "bic": "AGBACZPP",
+      "sips": true
+    },
+    "0720": {
+      "nazev": "Národná banka Slovenska",
+      "bic": "NBSBSKBX",
+      "sips": true
+    },
+    "0900": {
+      "nazev": "Slovenská sporiteľňa, a.s.",
+      "bic": "GIBASKBX",
+      "sips": true
+    },
+    "1100": {
+      "nazev": "Tatra banka, a.s.",
+      "bic": "TATRSKBX",
+      "sips": true
+    },
+    "1111": {
+      "nazev": "UniCredit Bank Czech Republic and Slovakia, a.s., pobočka zahraničnej banky",
+      "bic": "UNCRSKBX",
+      "sips": true
+    },
+    "2010": {
+      "nazev": "Fio banka, a.s.",
+      "bic": "FIOBCZPP",
+      "sips": true
+    },
+    "2070": {
+      "nazev": "TRINITY BANK a.s.",
+      "bic": "MPUBCZPP",
+      "sips": true
+    },
+    "2250": {
+      "nazev": "Banka CREDITAS a.s.",
+      "bic": "CTASCZ22",
+      "sips": true
+    },
+    "3000": {
+      "nazev": "Slovenská záručná a rozvojová banka, a.s.",
+      "bic": "SLZBSKBA",
+      "sips": true
+    },
+    "3030": {
+      "nazev": "Air bank a.s.",
+      "bic": "AIRACZPP",
+      "sips": true
+    },
+    "3100": {
+      "nazev": "Prima banka Slovensko, a.s. – kód pre dobeh platieb",
+      "bic": "LUBASKBX",
+      "sips": true
+    },
+    "5600": {
+      "nazev": "Prima banka Slovensko, a.s.",
+      "bic": "KOMASK2X",
+      "sips": true
+    },
+    "5800": {
+      "nazev": "J&T BANKA, a.s.",
+      "bic": "JTBPCZPP",
+      "sips": true
+    },
+    "5900": {
+      "nazev": "Prvá stavebná sporiteľňa, a.s.",
+      "bic": "PRVASKBA",
+      "sips": true
+    },
+    "6000": {
+      "nazev": "PPF banka a.s.",
+      "bic": "PMBPCZPP",
+      "sips": true
+    },
+    "6363": {
+      "nazev": "Partners Banka, a.s.",
+      "bic": "PTBNCZPP",
+      "sips": true
+    },
+    "6500": {
+      "nazev": "Československá obchodná banka, a.s. (predtým 365.bank, a.s.) - kód pre dobeh platieb",
+      "bic": "POBNSKBA",
+      "sips": true
+    },
+    "7300": {
+      "nazev": "ING Bank N.V., pobočka zahraničnej banky",
+      "bic": "INGBSKBX",
+      "sips": false
+    },
+    "7500": {
+      "nazev": "Československá obchodná banka, a.s.",
+      "bic": "CEKOSKBX",
+      "sips": true
+    },
+    "7930": {
+      "nazev": "Bausparkasse Wüstenrot Aktiengesselschaft, pobočka zahraničnej banky",
+      "bic": "WUSTSKBA",
+      "sips": true
+    },
+    "8100": {
+      "nazev": "Komerční banka, a.s., pobočka zahraničnej banky",
+      "bic": "KOMBSKBA",
+      "sips": true
+    },
+    "8120": {
+      "nazev": "Penta Bank, a.s.",
+      "bic": "BSLOSK22",
+      "sips": true
+    },
+    "8130": {
+      "nazev": "Citibank Europe plc, pobočka zahraničnej banky",
+      "bic": "CITISKBA",
+      "sips": false
+    },
+    "8160": {
+      "nazev": "EXIMBANKA SR",
+      "bic": "EXSKSKBX",
+      "sips": true
+    },
+    "8180": {
+      "nazev": "Štátna pokladnica",
+      "bic": "SPSRSKBA",
+      "sips": true
+    },
+    "8191": {
+      "nazev": "Centrálny depozitár cenných papierov SR, a.s.",
+      "bic": "",
+      "sips": false
+    },
+    "8320": {
+      "nazev": "J&T BANKA, a.s., pobočka zahraničnej banky",
+      "bic": "JTBPSKBA",
+      "sips": true
+    },
+    "8330": {
+      "nazev": "Fio banka, a.s., pobočka zahraničnej banky",
+      "bic": "FIOZSKBA",
+      "sips": true
+    },
+    "8360": {
+      "nazev": "mBank S.A., pobočka zahraničnej banky",
+      "bic": "BREXSKBX",
+      "sips": true
+    },
+    "8370": {
+      "nazev": "Oberbank AG pobočka zahraničnej banky v Slovenskej republike",
+      "bic": "OBKLSKBA",
+      "sips": true
+    },
+    "8400": {
+      "nazev": "COFIDIS SA, pobočka zahraničnej banky",
+      "bic": "",
+      "sips": false
+    },
+    "8420": {
+      "nazev": "BKS Bank AG, pobočka zahraničnej banky v SR",
+      "bic": "BFKKSKBB",
+      "sips": true
+    },
+    "8450": {
+      "nazev": "PKO BP S.A., pobočka zahraničnej banky",
+      "bic": "BPKOSKBB",
+      "sips": false
+    },
+    "9950": {
+      "nazev": "Nexi Central Europe, a.s.",
+      "bic": "",
+      "sips": false
+    },
+    "9952": {
+      "nazev": "Trust Pay, a.s.",
+      "bic": "TPAYSKBX",
+      "sips": false
+    },
+    "9955": {
+      "nazev": "Unifiedpost Payments, organizačná zložka",
+      "bic": "PANXSK22",
+      "sips": false
+    },
+    "9956": {
+      "nazev": "Payout a.s.",
+      "bic": "PYYUSK22",
+      "sips": false
+    }
+  }
+}
