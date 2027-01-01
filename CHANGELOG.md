@@ -2,10 +2,15 @@
 
 Všechny významné změny v tomto projektu jsou zapsané v tomto souboru.
 
-## [Nevydáno]
+## [0.2.0] - 2027-01-02
 
-- MCP server `mcp_server.py` pro AI asistenty: hledání adres a firem, kontrola údajů, převod účtu na IBAN a číselníky. Běží lokálně přes stdio a nepotřebuje další knihovny. DIČ s rodným číslem odmítá a z výsledků ho škrtá.
-- GitHub Actions: testy včetně widgetu v prohlížeči, kontrola zranitelností v závislostech a CodeQL. Dependabot hlídá nové verze.
+- MCP server `mcp_server.py` pro AI asistenty: hledání adres a firem, kontrola údajů, převod účtu na IBAN a číselníky. Běží lokálně přes stdio. Základ napsal a poslal [smety](https://github.com/smety) v [PR 1](https://github.com/MikeJeGit/naseptavac-adres/pull/1), díky.
+- MCP pozná, jestli zadání sedí na jedinou skutečnou adresu, a vrátí ji zvlášť. Jinak řekne, co doplnit.
+- MCP zkontroluje až 50 záznamů najednou, vypíše celý seznam bank a doplní rozepsaný e-mail.
+- MCP kontroluje DIČ živnostníka s předponou CZ (jen tvar, do VIES nejde) a ve výsledku firmy ho ukazuje. Samotné rodné číslo odmítá. U DIČ bez kódu země řekne, jak ho napsat.
+- Instalace MCP bez klonování repa přes `uvx`, návod pro Claude Code, Claude Desktop, Cursor a Codex a podklady pro balíček `naseptavac-adres.mcpb`.
+- Oprava: `/api/firmy` už do ARES ani RPO nepošle dotaz, ve kterém je rodné číslo. Vrátí prázdný seznam.
+- V repu jsou soubory pro GitHub Actions a Dependabot. Actions jsou ale vypnuté, testy před vydáním pouštíme ručně.
 
 ## [0.1.0] - 2026-12-31
 

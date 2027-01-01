@@ -170,36 +170,73 @@ Slovenské adresy vrací až po stažení slovenské databáze (`python3 sk_adre
 
 ## MCP pro AI asistenty
 
-Claude a další asistenti, kteří umí [MCP](https://modelcontextprotocol.io/), můžou stejná data a kontroly používat přímo v konverzaci. Server `mcp_server.py` běží u vás na počítači, asistent si ho spouští sám a služba na portu 3070 k tomu běžet nemusí.
+Claude, Cursor, Codex a další asistenti, kteří umí [MCP](https://modelcontextprotocol.io/), můžou stejná data a kontroly používat přímo v konverzaci. Server běží u vás na počítači, asistent si ho spouští sám a služba na portu 3070 k tomu běžet nemusí.
 
-Nejdřív jednou spusťte `./spustit.sh`, připraví prostředí a adresy. V Claude Code pak server přidáte takhle (cesty musí být celé):
+### Instalace
+
+**1. Nainstalujte [uv](https://docs.astral.sh/uv/getting-started/installation/).** Python ani git nepotřebujete, Python si uv stáhne samo.
 
 ```sh
-claude mcp add naseptavac-adres -- /cesta/naseptavac-adres/.venv/bin/python /cesta/naseptavac-adres/mcp_server.py
+curl -LsSf https://astral.sh/uv/install.sh | sh                                            # Mac a Linux
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"         # Windows
 ```
 
-Ostatní programy mívají nastavení v JSON:
+**2. V novém okně terminálu stáhněte server a české adresy** (asi 63 MB, zhruba minuta). Na konci se vypíše, kam se uložily:
 
-```json
-{
-  "mcpServers": {
-    "naseptavac-adres": {
-      "command": "/cesta/naseptavac-adres/.venv/bin/python",
-      "args": ["/cesta/naseptavac-adres/mcp_server.py"]
+```sh
+uvx --from https://github.com/MikeJeGit/naseptavac-adres/archive/refs/heads/main.zip naseptavac-adres-mcp --stahni
+```
+
+**3. Přidejte ho do svého asistenta:**
+
+- **Claude Code**
+
+  ```sh
+  claude mcp add -s user naseptavac-adres -- uvx --from https://github.com/MikeJeGit/naseptavac-adres/archive/refs/heads/main.zip naseptavac-adres-mcp --stahni
+  ```
+
+- **Codex**
+
+  ```sh
+  codex mcp add naseptavac-adres -- uvx --from https://github.com/MikeJeGit/naseptavac-adres/archive/refs/heads/main.zip naseptavac-adres-mcp --stahni
+  ```
+
+- **Cursor:** [přidat jedním kliknutím](https://cursor.com/en/install-mcp?name=naseptavac-adres&config=eyJjb21tYW5kIjoidXZ4IiwiYXJncyI6WyItLWZyb20iLCJodHRwczovL2dpdGh1Yi5jb20vTWlrZUplR2l0L25hc2VwdGF2YWMtYWRyZXMvYXJjaGl2ZS9yZWZzL2hlYWRzL21haW4uemlwIiwibmFzZXB0YXZhYy1hZHJlcy1tY3AiLCItLXN0YWhuaSJdfQ%3D%3D), nebo vložte nastavení níže do `~/.cursor/mcp.json`.
+
+- **Claude Desktop:** z [vydání](https://github.com/MikeJeGit/naseptavac-adres/releases/latest) 0.2.0 a novějšího stáhněte `naseptavac-adres.mcpb` a otevřete ho. Kroky 1 a 2 k tomu nepotřebujete, adresy se stáhnou samy při prvním spuštění. Druhá cesta je vložit nastavení níže do `claude_desktop_config.json` (Settings, Developer, Edit Config).
+
+- **Ostatní programy** mívají nastavení v JSON:
+
+  ```json
+  {
+    "mcpServers": {
+      "naseptavac-adres": {
+        "command": "uvx",
+        "args": ["--from", "https://github.com/MikeJeGit/naseptavac-adres/archive/refs/heads/main.zip", "naseptavac-adres-mcp", "--stahni"]
+      }
     }
   }
-}
-```
+  ```
+
+Když program `uvx` nenajde, napište místo něj celou cestu, vypíše ji `which uvx` (na Windows `where uvx`).
+
+Pak asistentovi napište třeba: „Ověř adresu Vodičkova 10 Praha a zkontroluj e-mail jan@gamil.cz.“ Měl by vrátit Vodičkovu 677/10 se PSČ 110 00 a navrhnout jan@gmail.com.
+
+Slovenské adresy přidá přepínač `--stahni-sk` za `--stahni` (v krocích 2 i 3, dalších asi 160 MB). Novou verzi serveru stáhne krok 2 s `uvx --refresh`. Adresy vycházejí jednou měsíčně: smažte soubor `ruian.sqlite` a krok 2 zopakujte, Claude Desktop stačí restartovat. Soubor je ve složce `naseptavac-adres`, na Macu v `~/Library/Application Support`, na Linuxu v `~/.local/share`, na Windows v `%LOCALAPPDATA%`.
+
+Máte repo naklonované? Po `./spustit.sh` stačí `claude mcp add naseptavac-adres -- /cesta/naseptavac-adres/.venv/bin/python /cesta/naseptavac-adres/mcp_server.py`, cesty musí být celé.
+
+### Nástroje
 
 | Nástroj | Co dělá |
 |---|---|
-| `najdi_adresu` | české a slovenské adresy i přes překlepy |
-| `najdi_firmu` | firmy podle IČO nebo názvu z ARES a RPO |
-| `zkontroluj_udaje` | e-mail, doména, telefon, účet, IBAN, jméno, stát, DIČ, datová schránka a NACE, i víc najednou |
-| `ucet_na_iban` | převod českého nebo slovenského účtu na IBAN |
-| `hledej_v_ciselniku` | banky, země, datové schránky úřadů, obory NACE, jména |
+| `najdi_adresu` | Najde českou nebo slovenskou adresu i přes překlepy. Když zadání sedí na jedinou skutečnou adresu, vrátí ji v poli `jista`. Jinak řekne, co doplnit, a dá návrhy na výběr. |
+| `najdi_firmu` | Firmy podle IČO nebo názvu z ARES a RPO, u českých i DIČ |
+| `zkontroluj_udaje` | Adresa, e-mail, doména, telefon, účet, IBAN, jméno, stát, DIČ, datová schránka a NACE. Jednotlivě, nebo přes `radky` až 50 záznamů najednou se souhrnem, které mají chybu. |
+| `ucet_na_iban` | Převod českého nebo slovenského účtu na IBAN |
+| `hledej_v_ciselniku` | Banky (i celý seznam), země, datové schránky úřadů, obory NACE, křestní jména, příjmení a doplnění rozepsaného e-mailu |
 
-Pozor na soukromí: co asistentovi napíšete a co mu nástroje vrátí, zpracuje i jeho poskytovatel. DIČ živnostníka s 9 nebo 10 číslicemi (rodné číslo) proto server odmítne a z výsledků hledání firem ho vyškrtne. Když ho ale napíšete do konverzace sami, server tomu zabránit nemůže. DIČ se v EU VIES ověřuje, jen když si o to asistent řekne.
+Pozor na soukromí: co asistentovi napíšete a co mu nástroje vrátí, zpracuje i jeho poskytovatel. Samotné rodné číslo server odmítne a do žádného registru ho nepošle. Když ho ale napíšete do konverzace sami, server tomu zabránit nemůže. DIČ živnostníka s předponou CZ je veřejný údaj, ve výsledcích firem proto zůstává a server u něj zkontroluje tvar, do EU VIES ho neposílá. Ostatní DIČ se ve VIES ověří, jen když si o to asistent řekne.
 
 ## Nastavení
 
@@ -231,7 +268,7 @@ Nové české adresy vycházejí jednou měsíčně: `python3 ruian_import.py da
 - **Podrobnější kontrola zahraničních telefonů.** Dnes je API hlídá podle číslovacího plánu (bez knihovny `phonenumberslite` jen podle délky) a políčko ve formuláři má na výběr jen předvolby +420 a +421.
 - **Měsíční obnova adres bez restartu.** Dnes nová data stáhnete jedním příkazem a službu restartujete.
 - **Balíčky pro React a WooCommerce.** Dnes se do stránky vkládá jeden řádek, hotový doplněk chybí.
-- **Hromadná kontrola CSV.** Dnes se údaje kontrolují po jednom, nástroj na celou tabulku chybí.
+- **Hromadná kontrola CSV.** Dnes zvládne tabulku po 50 řádcích AI asistent přes [MCP](#mcp-pro-ai-asistenty), samostatný příkaz na celý soubor chybí.
 
 Celý seznam je v [PLAN.md](PLAN.md). Chcete něco z toho dřív? Pošlete úpravu, nebo napište do [Issues](https://github.com/MikeJeGit/naseptavac-adres/issues).
 

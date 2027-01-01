@@ -143,18 +143,24 @@ class Nastroje(Zaklad):
 
     def test_rodne_cislo_neprojde(self):
         with mock.patch.object(mcp_server.dic, "kontrola_dic") as k:
-            for h in ("CZ7001011234", "cz 700101/1234", "CZ700101123", "7001011234", "700101/1234"):
+            for h in ("7001011234", "700101/1234"):
                 r = self.nastroj("zkontroluj_udaje", dic=h)
                 self.assertTrue(r["isError"], h)
                 self.assertNotIn("1234", json.dumps(r))
             k.assert_not_called()
+        # S předponou CZ je to DIČ živnostníka: zkontroluje se, ale do VIES neodejde.
+        with mock.patch.object(mcp_server.dic.Vies, "_posli") as vies:
+            for h in ("CZ7001011234", "cz 700101/1234", "CZ700101123"):
+                d = self.nastroj("zkontroluj_udaje", dic=h, overit_vies=True)["structuredContent"]["dic"]
+                self.assertTrue(d["ok"] and d["fyzicka_osoba"], h)
+                self.assertIsNone(d["vies"])
+            vies.assert_not_called()
         with mock.patch.object(server.ARES, "hledej", return_value=[dict(FIRMA)]) as h:
             self.assertTrue(self.nastroj("najdi_firmu", dotaz="700101/1234")["isError"])
             h.assert_not_called()
             d = self.nastroj("najdi_firmu", dotaz="Jan Smyšlený")["structuredContent"]
-        self.assertEqual(d["firmy"][0]["dic"], "")
-        self.assertTrue(d["firmy"][0]["dic_skryto"])
-        self.assertNotIn("7001011234", json.dumps(d))
+        self.assertEqual(d["firmy"][0]["dic"], "CZ7001011234")
+        self.assertNotIn("dic_skryto", d["firmy"][0])
 
     def test_firma_a_vypadek(self):
         with mock.patch.object(server.ARES, "hledej", return_value=[{**FIRMA, "dic": "CZ00006947"}]):

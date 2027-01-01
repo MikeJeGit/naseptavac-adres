@@ -1,0 +1,37 @@
+{
+  "manifest_version": "0.4",
+  "name": "naseptavac-adres",
+  "display_name": "Našeptávač adres",
+  "version": "0.2.0",
+  "description": "České a slovenské adresy, firmy a kontroly údajů: e-mail, telefon, účet, IBAN, DIČ a další.",
+  "long_description": "Najde skutečnou adresu v Česku a na Slovensku, firmu podle IČO nebo názvu a zkontroluje údaje z formulářů, i celou tabulku najednou. Běží na vašem počítači. Při prvním spuštění stáhne adresy z ČÚZK (asi 63 MB).",
+  "author": { "name": "Mike Oganesjan", "url": "https://github.com/MikeJeGit" },
+  "repository": { "type": "git", "url": "https://github.com/MikeJeGit/naseptavac-adres" },
+  "license": "MIT",
+  "server": {
+    "type": "uv",
+    "entry_point": "mcp_server.py",
+    "mcp_config": {
+      "command": "uv",
+      "args": ["run", "--directory", "${__dirname}", "mcp_server.py", "--stahni"],
+      "env": { "STAHNI_SK": "${user_config.slovensko}" }
+    }
+  },
+  "user_config": {
+    "slovensko": {
+      "type": "boolean",
+      "title": "Stáhnout i slovenské adresy",
+      "description": "Dalších asi 160 MB. Slovenské firmy, telefony a účty fungují i bez nich.",
+      "default": false,
+      "required": false
+    }
+  },
+  "tools": [
+    { "name": "najdi_adresu", "description": "Najde skutečnou českou nebo slovenskou adresu s PSČ" },
+    { "name": "najdi_firmu", "description": "Najde firmu podle IČO nebo názvu v ARES a RPO" },
+    { "name": "zkontroluj_udaje", "description": "Zkontroluje údaje jednotlivě i celou tabulku najednou" },
+    { "name": "ucet_na_iban", "description": "Převede číslo účtu na IBAN" },
+    { "name": "hledej_v_ciselniku", "description": "Banky, země, datové schránky úřadů, obory NACE, jména, e-mailové domény" }
+  ],
+  "compatibility": { "platforms": ["darwin", "win32", "linux"], "runtimes": { "python": ">=3.11" } }
+}

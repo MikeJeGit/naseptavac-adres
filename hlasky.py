@@ -36,6 +36,7 @@ _HLASKY: dict[str, dict[str, str]] = {
         "dic_sk_11": "Slovenské IČ DPH nesplňuje kontrolní dělitelnost 11.",
         "dic_rc_vies": "České DIČ fyzické osoby se z důvodu ochrany rodného čísla neposílá do VIES.",
         "dic_vies_vypadek": "Registr VIES teď neodpovídá, ověřen je jen tvar DIČ.",
+        "dic_vies_nestihl": "Na ověření ve VIES už nezbyl čas, ověřen je jen tvar DIČ.",
         "dic_vies_neplatne": "DIČ není v evropském registru VIES evidováno jako platné.",
         "jmeno_tvar": "Jméno nevypadá správně, zkontrolujte ho prosím.",
         "zeme_neznama": "Neznámá země, zkontrolujte prosím název nebo kód ISO.",
@@ -60,6 +61,7 @@ _HLASKY: dict[str, dict[str, str]] = {
         "domena_tvar": "Webová adresa nemá platný tvar.",
         "domena_verejna": "Zadejte veřejnou doménu (např. firma.cz).",
         "domena_neplatna": "Doména nemá platný tvar.",
+        "domena_neoverena": "Doménu jsme teď v DNS neověřili, zkuste to za minutu znovu.",
         "domena_neexistuje": "Doména {domena} není v provozu, zkontrolujte ji prosím.",
     },
     "sk": {
@@ -96,6 +98,7 @@ _HLASKY: dict[str, dict[str, str]] = {
         "dic_sk_11": "Slovenské IČ DPH nespĺňa kontrolnú deliteľnosť číslom 11.",
         "dic_rc_vies": "České DIČ fyzickej osoby sa z dôvodu ochrany rodného čísla neposiela do VIES.",
         "dic_vies_vypadek": "Register VIES teraz neodpovedá, overený je iba tvar IČ DPH.",
+        "dic_vies_nestihl": "Na overenie vo VIES už nezostal čas, overený je iba tvar IČ DPH.",
         "dic_vies_neplatne": "IČ DPH nie je v európskom registri VIES evidované ako platné.",
         "jmeno_tvar": "Meno nevyzerá správne, skontrolujte ho prosím.",
         "zeme_neznama": "Neznáma krajina, skontrolujte prosím názov alebo kód ISO.",
@@ -120,6 +123,7 @@ _HLASKY: dict[str, dict[str, str]] = {
         "domena_tvar": "Webová adresa nemá platný tvar.",
         "domena_verejna": "Zadajte verejnú doménu (napr. firma.sk).",
         "domena_neplatna": "Doména nemá platný tvar.",
+        "domena_neoverena": "Doménu sme teraz v DNS neoverili, skúste to o minútu znova.",
         "domena_neexistuje": "Doména {domena} nie je v prevádzke, skontrolujte ju prosím.",
     },
 }
