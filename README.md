@@ -168,6 +168,39 @@ curl "http://127.0.0.1:3070/api/kontrola?email=jan@gamil.cz&ucet=19-2000145399/0
 
 Slovenské adresy vrací až po stažení slovenské databáze (`python3 sk_adresy_import.py data/ra_sk.sqlite`), do té doby přijde prázdný seznam.
 
+## MCP pro AI asistenty
+
+Claude a další asistenti, kteří umí [MCP](https://modelcontextprotocol.io/), můžou stejná data a kontroly používat přímo v konverzaci. Server `mcp_server.py` běží u vás na počítači, asistent si ho spouští sám a služba na portu 3070 k tomu běžet nemusí.
+
+Nejdřív jednou spusťte `./spustit.sh`, připraví prostředí a adresy. V Claude Code pak server přidáte takhle (cesty musí být celé):
+
+```sh
+claude mcp add naseptavac-adres -- /cesta/naseptavac-adres/.venv/bin/python /cesta/naseptavac-adres/mcp_server.py
+```
+
+Ostatní programy mívají nastavení v JSON:
+
+```json
+{
+  "mcpServers": {
+    "naseptavac-adres": {
+      "command": "/cesta/naseptavac-adres/.venv/bin/python",
+      "args": ["/cesta/naseptavac-adres/mcp_server.py"]
+    }
+  }
+}
+```
+
+| Nástroj | Co dělá |
+|---|---|
+| `najdi_adresu` | české a slovenské adresy i přes překlepy |
+| `najdi_firmu` | firmy podle IČO nebo názvu z ARES a RPO |
+| `zkontroluj_udaje` | e-mail, doména, telefon, účet, IBAN, jméno, stát, DIČ, datová schránka a NACE, i víc najednou |
+| `ucet_na_iban` | převod českého nebo slovenského účtu na IBAN |
+| `hledej_v_ciselniku` | banky, země, datové schránky úřadů, obory NACE, jména |
+
+Pozor na soukromí: co asistentovi napíšete a co mu nástroje vrátí, zpracuje i jeho poskytovatel. DIČ živnostníka s 9 nebo 10 číslicemi (rodné číslo) proto server odmítne a z výsledků hledání firem ho vyškrtne. Když ho ale napíšete do konverzace sami, server tomu zabránit nemůže. DIČ se v EU VIES ověřuje, jen když si o to asistent řekne.
+
 ## Nastavení
 
 Proměnné prostředí:
@@ -204,7 +237,7 @@ Celý seznam je v [PLAN.md](PLAN.md). Chcete něco z toho dřív? Pošlete úpra
 
 ## Soukromí
 
-Dotazy se nikam nezapisují ani nelogují, jen odpovědi registrů firem a DNS si server nejvýš den drží v paměti, ať se neptá dvakrát. Ven ze serveru jde jen samotná doména e-mailu nebo webu do DNS, hledaná firma do ARES nebo u slovenských formulářů do RPO a firemní DIČ do EU VIES. Widget ho tam ověřuje sám, vypnete to na políčku atributem `data-naseptavac-vies="off"` nebo na serveru proměnnou `VIES=0`. Vypnout jde i všechno ostatní. České DIČ živnostníka o 9 nebo 10 číslicích (rodné číslo) neopouští prohlížeč, na server ani do VIES se neposílá.
+Dotazy se nikam nezapisují ani nelogují, jen odpovědi registrů firem a DNS si server nejvýš den drží v paměti, ať se neptá dvakrát. Ven ze serveru jde jen samotná doména e-mailu nebo webu do DNS, hledaná firma do ARES nebo u slovenských formulářů do RPO a firemní DIČ do EU VIES. Widget ho tam ověřuje sám, vypnete to na políčku atributem `data-naseptavac-vies="off"` nebo na serveru proměnnou `VIES=0`. Vypnout jde i všechno ostatní. České DIČ živnostníka o 9 nebo 10 číslicích (rodné číslo) neopouští prohlížeč, na server ani do VIES se neposílá. Jinak je to, když data používá AI asistent, viz [MCP](#mcp-pro-ai-asistenty).
 
 Po spuštění se server ještě zeptá GitHubu, jestli nevyšla novější verze, nejvýš jednou za 24 hodin. Volá `https://api.github.com/repos/MikeJeGit/naseptavac-adres/releases/latest` a prozradí mu jen svoje číslo verze (`User-Agent: naseptavac-adres/<verze>`), žádný token. Když nová verze je, napíše to do logu a v `/health` se objeví `nova_verze`, nic dalšího. Z prohlížečů vašich návštěvníků se GitHub nevolá nikdy. Vypnete to proměnnou `KONTROLA_VERZE=0`.
 

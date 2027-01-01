@@ -133,6 +133,18 @@ curl "http://127.0.0.1:3070/api/kontrola?email=jan@gamil.cz&ucet=19-2000145399/0
 
 Settings are environment variables, listed in the [Czech README](README.md#nastavení). To call the API from another site, set `CORS_DOMENY=example.cz`. Behind a reverse proxy that sends `X-Real-IP`, set `ZA_PROXY=1`.
 
+## MCP for AI assistants
+
+Claude and other assistants that speak [MCP](https://modelcontextprotocol.io/) can use the same data and checks in a conversation. `mcp_server.py` runs locally over stdio and needs no extra packages; the HTTP service does not have to run. Run `./spustit.sh` once to prepare the environment and the addresses, then:
+
+```sh
+claude mcp add naseptavac-adres -- /path/naseptavac-adres/.venv/bin/python /path/naseptavac-adres/mcp_server.py
+```
+
+Tools: `najdi_adresu` (addresses), `najdi_firmu` (companies), `zkontroluj_udaje` (checks e-mail, phone, bank account, IBAN, VAT ID and more), `ucet_na_iban` (bank account to IBAN), `hledej_v_ciselniku` (banks, countries, data boxes, NACE, names).
+
+Whatever you tell the assistant and whatever the tools return is also processed by the assistant's provider. Czech 9- or 10-digit sole-proprietor VAT IDs (birth numbers) are therefore refused on input and removed from company results, but the server cannot stop you from typing one into the conversation.
+
 ## What Mike plans when he finds the time (or beat him to it)
 
 - **Addresses and companies from more countries.** Today it covers Czechia and Slovakia; every other country needs its own open register and import.
@@ -147,7 +159,7 @@ The full list is in [PLAN.md](PLAN.md) (in Czech). Want something sooner? Send a
 
 ## Privacy
 
-Queries are neither written to disk nor logged; only answers from the company registers and DNS stay in memory for up to a day, so the server does not ask twice. Only the e-mail or website domain (DNS), the company you search for (ARES, or RPO on Slovak forms), and company VAT IDs (EU VIES) leave your server. The widget checks them in VIES on its own; turn it off with `data-naseptavac-vies="off"` on the field or `VIES=0` on the server. The rest can be turned off too. Czech 9- or 10-digit sole-proprietor VAT IDs (birth numbers) never leave the browser and are never sent to the server or VIES.
+Queries are neither written to disk nor logged; only answers from the company registers and DNS stay in memory for up to a day, so the server does not ask twice. Only the e-mail or website domain (DNS), the company you search for (ARES, or RPO on Slovak forms), and company VAT IDs (EU VIES) leave your server. The widget checks them in VIES on its own; turn it off with `data-naseptavac-vies="off"` on the field or `VIES=0` on the server. The rest can be turned off too. Czech 9- or 10-digit sole-proprietor VAT IDs (birth numbers) never leave the browser and are never sent to the server or VIES. AI assistants are a different case, see [MCP](#mcp-for-ai-assistants).
 
 After it starts, the server also asks GitHub whether a newer version is out, at most once every 24 hours. It calls `https://api.github.com/repos/MikeJeGit/naseptavac-adres/releases/latest` and tells it nothing but its own version (`User-Agent: naseptavac-adres/<version>`), no token. If there is a new version, it says so in the log and sets `nova_verze` in `/health`, nothing more. Your visitors' browsers never contact GitHub. Turn it off with `KONTROLA_VERZE=0`.
 

@@ -2,6 +2,11 @@
 
 Všechny významné změny v tomto projektu jsou zapsané v tomto souboru.
 
+## [Nevydáno]
+
+- MCP server `mcp_server.py` pro AI asistenty: hledání adres a firem, kontrola údajů, převod účtu na IBAN a číselníky. Běží lokálně přes stdio a nepotřebuje další knihovny. DIČ s rodným číslem odmítá a z výsledků ho škrtá.
+- GitHub Actions: testy včetně widgetu v prohlížeči, kontrola zranitelností v závislostech a CodeQL. Dependabot hlídá nové verze.
+
 ## [0.1.0] - 2026-12-31
 
 První veřejná verze.
