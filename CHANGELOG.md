@@ -2,7 +2,7 @@
 
 Všechny významné změny v tomto projektu jsou zapsané v tomto souboru.
 
-## [0.2.0] - zatím nevydáno
+## [0.2.0] - 2027-01-02
 
 - MCP server `mcp_server.py` pro AI asistenty: hledání adres a firem, kontrola údajů, převod účtu na IBAN a číselníky. Běží lokálně přes stdio. Základ napsal a poslal [smety](https://github.com/smety) v [PR 1](https://github.com/MikeJeGit/naseptavac-adres/pull/1), díky.
 - MCP pozná, jestli zadání sedí na jedinou skutečnou adresu, a vrátí ji zvlášť. Jinak řekne, co doplnit.
