@@ -124,6 +124,12 @@ def ucet_na_iban(hodnota: str, zeme: str = "CZ", jazyk: str = "cs") -> dict:
     return vysledek
 
 
+def seznam_bank(zeme: str) -> list[dict]:
+    """Všechny banky jedné země podle kódu."""
+    return [{"zeme": zeme, "kod": kod, "nazev": b["nazev"], "bic": b.get("bic", "")}
+            for kod, b in sorted(BANKY_CZSK.get(zeme, {}).items())]
+
+
 def najdi_banku(dotaz: str, zeme: str | None = None, limit: int = 7) -> list[dict]:
     """Vyhledá banku v ČR a SR podle kódu banky, BIC/SWIFT nebo názvu."""
     q = bez_diakritiky(" ".join(dotaz.split()))

@@ -1,0 +1,18 @@
+# Co do balíčku pro Claude Desktop nepatří
+.github
+docs
+testy
+static
+data
+vendor
+.venv
+Dockerfile
+compose.yaml
+spustit.sh
+spustit_mcp.py
+__pycache__
+PLAN.md
+*.mcpb
+build
+dist
+*.egg-info

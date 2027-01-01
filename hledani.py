@@ -19,6 +19,9 @@ ZBYTECNA_SK = ZBYTECNA | {"ulica"}
 _OZNACENE = re.compile(r"\b(?:c\.?\s*(?:(ev)|[po])?|(ev)\.\s*c)\b\.?\s*(?=(\d+))")
 # Slovensky navíc „s. č. 42“ (súpisné číslo) a „o. č. 5“ (orientačné číslo)
 _OZNACENE_SK = re.compile(r"\b(?:c\.?\s*(?:(ev)|[pos])?|(ev)\.\s*c|[so]\.\s*c)\b\.?\s*(?=(\d+))")
+# Číslo, u kterého je napsané, že je popisné (súpisné), nebo orientační. Pro jistou adresu na tom záleží.
+_JEN_CP = re.compile(r"\b(?:c\.?\s*p|s\.\s*c)\b\.?\s*(\d+)")
+_JEN_CO = re.compile(r"\b(?:c\.?\s*o|o\.\s*c)\b\.?\s*(\d+)")
 MIST_NA_DOTAZ = 2000
 MIST_S_CISLEM = 600
 
@@ -196,19 +199,110 @@ class Hledac:
                 return self._vyber(nalez, limit, zeme=self.zeme if pridat_zemi else None)
         return []
 
-    def _hledej_se_skore(self, dotaz: str, limit: int = 7, opravovat: bool = False, bez_oprav: bool = False) -> list:
+    def presne(self, dotaz: str, limit: int = 50) -> list[tuple[tuple, tuple]]:
+        """Domy, na které dotaz sedí beze zbytku, tedy bez oprav, začátků slov a odhadů.
+
+        Hledá v celé databázi, ne jen mezi nejlepšími návrhy. Jediný výsledek proto znamená jedinou takovou adresu.
+        """
+        rozbor = self._rozeber(dotaz, slov=20, cisel=7)
+        text = bez_diakritiky(dotaz)
+        if rozbor is None or len(slova(text)) > 20 or len(re.findall(r"\d+", text)) > 7:
+            return []  # co se do rozboru nevešlo, to by se nezkontrolovalo
+        tokeny, sady, cisla_domu, jen_evidencni = rozbor
+        jen_cp, jen_co = set(_JEN_CP.findall(text)), set(_JEN_CO.findall(text))
+        pismena = [[s for s, _ in self.moznosti(t, False, bez_oprav=True)]
+                   for t in tokeny if t not in self.zbytecna and not t[0].isdigit()]
+        nalez: dict[int | str, tuple[tuple, tuple]] = {}
+        for cisla in sady:
+            for kolik in range(max(0, len(cisla) - 2), len(cisla)):  # jedno nebo dvě čísla jsou dům, zbytek patří k místu
+                for vyber in combinations(range(len(cisla)), kolik):
+                    do_mista = [cisla[i] for i in vyber]
+                    domu = [c for i, c in enumerate(cisla) if i not in vyber]
+                    if not (pismena or do_mista) or cisla_domu & set(do_mista):
+                        continue
+                    podminky = ["(" + " OR ".join(f'"{s}"' for s in m) + ")" for m in pismena] + [f'"{c}"' for c in do_mista]
+                    a, b = domu[0], domu[-1]
+                    sql = ("SELECT m.id, m.ulice, m.cast, m.obec, m.mesto, m.psc, m.kod_obce, m.vaha, m.n_nazev, m.n_text, "
+                           "a.poradi, a.kod, a.ev, a.cp, a.co FROM hledani h JOIN mista m ON m.id = h.rowid "
+                           "JOIN adresy a ON a.misto = m.id WHERE hledani MATCH ? AND ")
+                    if len(domu) == 1:
+                        sql += "(a.cp = ? OR lower(a.co) = ?)"
+                        par = [a, a]
+                    else:
+                        sql += "((a.cp = ? AND lower(a.co) = ?) OR (a.cp = ? AND lower(a.co) = ?))"
+                        par = [a, b, b, a]
+                    with self._zamek:
+                        radky = self._db().execute(f"{sql} ORDER BY h.rowid", (" AND ".join(podminky), *par)).fetchall()
+                    for r in radky:
+                        m, d = r[:10], r[10:]
+                        if (jen_evidencni and not d[2]) or (jen_cp and d[2]):
+                            continue
+                        if jen_cp - {d[3]} or jen_co - {re.sub(r"\D", "", d[4])} or not self._sedi(tokeny, m, d[3], d[4].lower()):
+                            continue
+                        nalez[d[1]] = (m, d)
+                        if len(nalez) >= limit:
+                            return list(nalez.values())
+        if len(nalez) == 1:  # část obce se stejným názvem, jaký má i jiná obec, sama o sobě nestačí
+            m = next(iter(nalez.values()))[0]
+            s_obci = set(slova(m[3])) <= set(tokeny) or m[5] in "".join(tokeny)
+            if not s_obci and set(slova(m[2])) <= set(tokeny):
+                with self._zamek:
+                    if self._db().execute("SELECT 1 FROM mista WHERE obec = ? LIMIT 1", (m[2],)).fetchone():
+                        return []
+        return list(nalez.values())
+
+    def _sedi(self, tokeny: list[str], m: tuple, cp: str, co: str) -> bool:
+        """Jde dotaz celý složit z úplných názvů ulice, části a obce, z PSČ a z čísla domu, aby žádné slovo nezbylo?
+
+        „Hustopeče“ proto nejsou Hustopeče nad Bečvou a „Horní 1, Loděnice“ není Horní Loděnice. Neúplný název stačí jen s PSČ.
+        """
+        psc, text = m[5], m[9].split()
+        pred_psc = text[:text.index(psc)] if psc in text else []  # končí obcí a městskou částí: „plzen 3“, „brno stred“
+        s_psc = psc in tokeny or any(tokeny[i:i + 2] == [psc[:3], psc[3:]] for i in range(len(tokeny)))
+        nazvy = [(druh, slova(n)) for druh, n in (("ulice", m[1]), ("cast", m[2]), ("obec", m[3]), ("obec", m[4])) if n]
+        if self.zeme == "SK":  # „Bratislava-Staré Mesto“ lidé píšou i jen jako Bratislava
+            nazvy += [("obec", n[:1]) for _, n in nazvy if n[0] in ("bratislava", "kosice")]
+        if m[2] == m[3]:
+            nazvy.append(("cast", slova(m[3])))
+
+        def stejne(a: str, b: str) -> bool:
+            return a == b or b in rozsir_zkratku(a, self.zeme) or a in rozsir_zkratku(b, self.zeme)
+
+        @lru_cache(maxsize=None)  # bez paměti by opakovaná slova v dotazu trvala exponenciálně dlouho
+        def slozit(i: int, pouzito: frozenset) -> bool:
+            if i == len(tokeny):  # číslo orientační a číslo v jiné části obce bez ulice nic neurčují
+                return "ulice" in pouzito and bool({"cp", "co"} & pouzito) or {"cast", "cp"} <= pouzito
+            kroky: set[tuple[int, str]] = set()
+            if tokeny[i] in ("ul", "ulice", "ulica", "psc", "obec", psc):
+                kroky.add((1, ""))
+            if tokeny[i:i + 2] == [psc[:3], psc[3:]]:
+                kroky.add((2, ""))
+            for druh, n in nazvy:
+                shoda = 0
+                while shoda < len(n) and i + shoda < len(tokeny) and stejne(tokeny[i + shoda], n[shoda]):
+                    shoda += 1
+                if shoda == len(n) or (s_psc and shoda and druh != "ulice"):
+                    kroky.add((shoda, druh))
+                    if druh == "obec":
+                        kroky |= {(d, druh) for d in range(shoda + 1, 8) if len(tokeny[i:i + d]) == d and tokeny[i:i + d] == pred_psc[-d:]}
+            kroky |= {(1, d) for d, c in (("cp", cp), ("co", co)) if c and tokeny[i] == c and d not in pouzito}
+            return any(slozit(i + delka, pouzito | {druh}) for delka, druh in kroky)
+
+        return slozit(0, frozenset())
+
+    def _rozeber(self, dotaz: str, slov: int = 8, cisel: int = 4) -> tuple[list[str], list[list[str]], set[str], bool] | None:
+        """Rozdělí dotaz na slova, možné sady čísel, čísla označená jako domovní a příznak čísla evidenčního."""
         text = bez_diakritiky(dotaz)
         znacky = self.oznacene.findall(text)
         jen_evidencni = any(z[0] or z[1] for z in znacky)
         cisla_domu = {z[2] for z in znacky}
         text = self.oznacene.sub(" ", text)
         text = re.sub(r"([a-z]{3})(\d)", r"\1 \2", text)  # „Dlouha5“
-        tokeny = slova(text)[:8]
+        tokeny = slova(text)[:slov]
         if len("".join(tokeny)) < 3:
-            return []
-        uziti = [t for t in tokeny if t not in self.zbytecna] or tokeny
-        pismena = [t for t in uziti if not t[0].isdigit()]
-        cisla = [t for t in uziti if t[0].isdigit()][:4]
+            return None
+        uziti = self._uziti(tokeny)
+        cisla = [t for t in uziti if t[0].isdigit()][:cisel]
         sady = [cisla]
         psc = re.search(r"\b(\d{3}) (\d{2})\b", text)
         if psc and psc[1] in cisla and psc[2] in cisla:
@@ -216,6 +310,17 @@ class Hledac:
             zbytek.remove(psc[1])
             zbytek.remove(psc[2])
             sady.append(zbytek + [psc[1] + psc[2]])
+        return tokeny, sady, cisla_domu, jen_evidencni
+
+    def _uziti(self, tokeny: list[str]) -> list[str]:
+        return [t for t in tokeny if t not in self.zbytecna] or tokeny
+
+    def _hledej_se_skore(self, dotaz: str, limit: int = 7, opravovat: bool = False, bez_oprav: bool = False) -> list:
+        rozbor = self._rozeber(dotaz)
+        if rozbor is None:
+            return []
+        tokeny, sady, cisla_domu, jen_evidencni = rozbor
+        pismena = [t for t in self._uziti(tokeny) if not t[0].isdigit()]
         slova_dotazu = [self.moznosti(s, opravovat, bez_oprav=bez_oprav) for s in pismena]
         return [x for sada in sady for x in self._varianty(slova_dotazu, sada, cisla_domu, jen_evidencni, limit)]
 

@@ -1,0 +1,34 @@
+# Jen pro MCP server: spuštění přes uvx a balíček pro Claude Desktop. Služba sama se neinstaluje, viz README.
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "naseptavac-adres"
+description = "MCP server pro české a slovenské adresy, firmy a kontroly údajů z formulářů"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md", "DATA_SOURCES.md"]
+requires-python = ">=3.11"
+dynamic = ["version", "dependencies"]
+
+[project.urls]
+Repository = "https://github.com/MikeJeGit/naseptavac-adres"
+
+[project.scripts]
+naseptavac-adres-mcp = "naseptavac_adres.spustit_mcp:main"
+
+[tool.setuptools]
+packages = ["naseptavac_adres"]
+include-package-data = false  # jinak by se přibalila i složka docs
+package-dir = { naseptavac_adres = "." }
+
+[tool.setuptools.package-data]
+naseptavac_adres = ["VERSION", "*.json", "*.txt", "*.tsv"]
+
+[tool.setuptools.dynamic]
+version = { file = "VERSION" }
+dependencies = { file = "requirements.txt" }
+
+[tool.uv]
+package = false  # v Claude Desktopu běží rovnou ze složky, nic se nesestavuje

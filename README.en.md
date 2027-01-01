@@ -135,15 +135,75 @@ Settings are environment variables, listed in the [Czech README](README.md#nasta
 
 ## MCP for AI assistants
 
-Claude and other assistants that speak [MCP](https://modelcontextprotocol.io/) can use the same data and checks in a conversation. `mcp_server.py` runs locally over stdio and needs no extra packages; the HTTP service does not have to run. Run `./spustit.sh` once to prepare the environment and the addresses, then:
+Claude, Cursor, Codex and other assistants that speak [MCP](https://modelcontextprotocol.io/) can use the same data and checks in a conversation. The server runs on your computer, the assistant starts it on its own, and the HTTP service does not have to run.
+
+### Install
+
+**1. Install [uv](https://docs.astral.sh/uv/getting-started/installation/).** You need neither Python nor git; uv downloads Python itself.
 
 ```sh
-claude mcp add naseptavac-adres -- /path/naseptavac-adres/.venv/bin/python /path/naseptavac-adres/mcp_server.py
+curl -LsSf https://astral.sh/uv/install.sh | sh                                            # Mac and Linux
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"         # Windows
 ```
 
-Tools: `najdi_adresu` (addresses), `najdi_firmu` (companies), `zkontroluj_udaje` (checks e-mail, phone, bank account, IBAN, VAT ID and more), `ucet_na_iban` (bank account to IBAN), `hledej_v_ciselniku` (banks, countries, data boxes, NACE, names).
+**2. In a new terminal window, download the server and the Czech addresses** (about 63 MB, roughly a minute). When it finishes, it prints where they are:
 
-Whatever you tell the assistant and whatever the tools return is also processed by the assistant's provider. Czech 9- or 10-digit sole-proprietor VAT IDs (birth numbers) are therefore refused on input and removed from company results, but the server cannot stop you from typing one into the conversation.
+```sh
+uvx --from https://github.com/MikeJeGit/naseptavac-adres/archive/refs/heads/main.zip naseptavac-adres-mcp --stahni
+```
+
+**3. Add it to your assistant:**
+
+- **Claude Code**
+
+  ```sh
+  claude mcp add -s user naseptavac-adres -- uvx --from https://github.com/MikeJeGit/naseptavac-adres/archive/refs/heads/main.zip naseptavac-adres-mcp --stahni
+  ```
+
+- **Codex**
+
+  ```sh
+  codex mcp add naseptavac-adres -- uvx --from https://github.com/MikeJeGit/naseptavac-adres/archive/refs/heads/main.zip naseptavac-adres-mcp --stahni
+  ```
+
+- **Cursor:** [add it with one click](https://cursor.com/en/install-mcp?name=naseptavac-adres&config=eyJjb21tYW5kIjoidXZ4IiwiYXJncyI6WyItLWZyb20iLCJodHRwczovL2dpdGh1Yi5jb20vTWlrZUplR2l0L25hc2VwdGF2YWMtYWRyZXMvYXJjaGl2ZS9yZWZzL2hlYWRzL21haW4uemlwIiwibmFzZXB0YXZhYy1hZHJlcy1tY3AiLCItLXN0YWhuaSJdfQ%3D%3D), or paste the settings below into `~/.cursor/mcp.json`.
+
+- **Claude Desktop:** download `naseptavac-adres.mcpb` from [release](https://github.com/MikeJeGit/naseptavac-adres/releases/latest) 0.2.0 or newer and open it. You can skip steps 1 and 2; the addresses download on the first start. Or paste the settings below into `claude_desktop_config.json` (Settings, Developer, Edit Config).
+
+- **Other programs** usually take JSON settings:
+
+  ```json
+  {
+    "mcpServers": {
+      "naseptavac-adres": {
+        "command": "uvx",
+        "args": ["--from", "https://github.com/MikeJeGit/naseptavac-adres/archive/refs/heads/main.zip", "naseptavac-adres-mcp", "--stahni"]
+      }
+    }
+  }
+  ```
+
+If a program cannot find `uvx`, use its full path, which `which uvx` prints (`where uvx` on Windows).
+
+Then ask, for example: "Verify the address Vodičkova 10 Praha and check the e-mail jan@gamil.cz." You should get Vodičkova 677/10, postcode 110 00, and the suggestion jan@gmail.com.
+
+For Slovak addresses add `--stahni-sk` after `--stahni` (in steps 2 and 3, about 160 MB more). To get a new server version, run step 2 with `uvx --refresh`. Addresses come out monthly: delete the file `ruian.sqlite` and repeat step 2, or just restart Claude Desktop. The file is in the `naseptavac-adres` folder under `~/Library/Application Support` on Mac, `~/.local/share` on Linux and `%LOCALAPPDATA%` on Windows.
+
+Have you cloned the repo? After `./spustit.sh`, this is enough (use full paths): `claude mcp add naseptavac-adres -- /path/naseptavac-adres/.venv/bin/python /path/naseptavac-adres/mcp_server.py`.
+
+### Tools
+
+Tool names and messages are in Czech, assistants handle that fine.
+
+| Tool | What it does |
+|---|---|
+| `najdi_adresu` | Finds a Czech or Slovak address despite typos. When the input fits exactly one real address, it is in the `jista` field. Otherwise the tool says what to add and offers suggestions. |
+| `najdi_firmu` | Companies by ID (IČO) or name from ARES and RPO, Czech ones with their VAT ID |
+| `zkontroluj_udaje` | Checks an address, e-mail, domain, phone, bank account, IBAN, name, country, VAT ID, data box and NACE code. One at a time, or up to 50 records at once through `radky`, with a summary of which ones are wrong. |
+| `ucet_na_iban` | Converts a Czech or Slovak bank account to IBAN |
+| `hledej_v_ciselniku` | Banks (or the full list), countries, public authority data boxes, NACE codes, first names, surnames, and completing a half-typed e-mail |
+
+Whatever you tell the assistant and whatever the tools return is also processed by the assistant's provider. The server refuses a bare Czech birth number and never sends it to any register, but it cannot stop you from typing one into the conversation. The VAT ID of a sole proprietor with the CZ prefix is public, so it stays in company results; the server checks its format only and does not send it to EU VIES. Other VAT IDs are checked in VIES only when the assistant asks for it.
 
 ## What Mike plans when he finds the time (or beat him to it)
 
@@ -153,7 +213,7 @@ Whatever you tell the assistant and whatever the tools return is also processed 
 - **A closer check of foreign phone numbers.** Today the API checks them against the numbering plan (without the `phonenumberslite` library only by length) and the form field offers just the +420 and +421 prefixes.
 - **Monthly address updates without a restart.** Today you download new data with one command and restart the service.
 - **React and WooCommerce packages.** Today you add one line to the page; there is no ready-made plugin.
-- **Bulk CSV check.** Today details are checked one at a time; a tool for a whole table is missing.
+- **Bulk CSV check.** Today an AI assistant can check a table 50 rows at a time through [MCP](#mcp-for-ai-assistants); a separate command for a whole file is missing.
 
 The full list is in [PLAN.md](PLAN.md) (in Czech). Want something sooner? Send a change, or write to [Issues](https://github.com/MikeJeGit/naseptavac-adres/issues).
 

@@ -12,6 +12,7 @@ import os
 import re
 import threading
 import time
+import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -40,6 +41,31 @@ def platne_ico(ico: str) -> bool:
         return False
     zbytek = sum(int(c) * v for c, v in zip(ico, range(8, 1, -1))) % 11
     return int(ico[7]) == (11 - zbytek) % 10
+
+
+_MESICE_RC = {m + navic for m in range(1, 13) for navic in (0, 20, 50, 70)}
+
+
+def obsahuje_rodne_cislo(text: str) -> bool:
+    """Může být kdekoli v textu rodné číslo? Takový dotaz nejde ven. Snese jakékoli oddělovače i jiné znaky pro číslice.
+
+    Devět nebo deset číslic vcelku odmítne vždy, rozdělené jen když dávají datum narození (měsíc může mít +20, +50 nebo +70).
+    """
+    text = "".join(str(unicodedata.decimal(z)) if z.isdecimal() else z
+                   for z in unicodedata.normalize("NFKC", text) if unicodedata.category(z) != "Cf")
+    useky = list(re.finditer(r"[0-9]+", text))
+    for i, prvni in enumerate(useky):
+        cislice, konec, minule = "", prvni.start(), 0
+        for u in useky[i:]:
+            mezera = text[konec:u.start()]
+            if len(mezera) > 5 or any(z.isalpha() for z in mezera) or platne_ico(u[0]) or len(cislice + u[0]) > 10:
+                break
+            if mezera == ", " and 3 <= minule <= 5:  # výčet čísel domů nebo PSČ za adresou
+                break
+            cislice, konec, minule = cislice + u[0], u.end(), len(u[0])
+            if len(cislice) >= 9 and (u is prvni or (int(cislice[2:4]) in _MESICE_RC and 1 <= int(cislice[4:6]) <= 31)):
+                return True
+    return False
 
 
 class Ares:
@@ -256,7 +282,9 @@ class Rpo:
 
 
 def hledej_firmy(dotaz: str, zeme: tuple[str, ...] = ("CZ",), ares: Ares | None = None, rpo: Rpo | None = None) -> list[dict]:
-    """Hledá firmy v CZ (ARES), SK (RPO) nebo v obou registrech současně."""
+    """Hledá firmy v CZ (ARES), SK (RPO) nebo v obou registrech současně. Rodné číslo do registrů nepošle."""
+    if obsahuje_rodne_cislo(dotaz):
+        return []
     if zeme == ("CZ",):
         return ares.hledej(dotaz) if ares else []
     if zeme == ("SK",):
